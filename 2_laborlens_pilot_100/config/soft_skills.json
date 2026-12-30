@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Teamwork",
+    "zh": "團隊合作",
+    "explicit": "團隊合作|團隊協作|teamwork|team player|collaboration skills|跨部門合作|團隊精神|collaborative skills|協同合作",
+    "implicit": "collaborat(?:e|ing|ion) with|partner(?:ing)? (?:closely )?with|work(?:ing)? (?:closely |together )?with|cross.functional teams|與.{1,22}(?:合作|協作|配合)|跨部門協作"
+  },
+  {
+    "id": 2,
+    "name": "Communication",
+    "zh": "溝通能力",
+    "explicit": "溝通|表達能力|communication(?: skills)?|communicate|articulate",
+    "implicit": "present.{0,40}(?:insights|stakeholders|audience)|explain.{0,25}(?:concepts|technical)|需求訪談|擔任講師"
+  },
+  {
+    "id": 3,
+    "name": "Time Management",
+    "zh": "時間管理",
+    "explicit": "時間管理|time management|時程管理",
+    "implicit": "prioriti[sz]e.{1,25}(?:work|tasks|projects)|meet deadlines|manage multiple|進度控管|掌控進度"
+  },
+  {
+    "id": 4,
+    "name": "Problem-Solving",
+    "zh": "問題解決",
+    "explicit": "問題解決|解決問題|problem.solving|solve (?:complex |technical )?problems",
+    "implicit": "troubleshoot|root.cause|debugg?ing|問題排[查除]|故障排除|異常排除|障礙排除|問題分析|解決.{1,10}問題"
+  },
+  {
+    "id": 5,
+    "name": "Leadership",
+    "zh": "領導能力",
+    "explicit": "leadership skills|領導能力|leadership experience|team leadership",
+    "implicit": "mentor(?:ing)? (?:and |other |junior |less |team |engineers)|lead (?:a |the |cross.functional )?team|帶領團隊|指導新人"
+  },
+  {
+    "id": 6,
+    "name": "Continuous Learning",
+    "zh": "持續學習",
+    "explicit": "自我學習|持續學習|主動學習|continuous learning|eag(?:er|erness) to learn|willingness to learn",
+    "implicit": "keep up.to.date|stay (?:current|up.to.date)|學習新技術|研究新技術|learn new"
+  },
+  {
+    "id": 7,
+    "name": "Adaptability",
+    "zh": "適應能力",
+    "explicit": "adaptability|adaptable|適應力|適應能力",
+    "implicit": "adapt to|適應.{0,6}(?:變化|變動)|comfortable with ambiguity"
+  },
+  {
+    "id": 8,
+    "name": "Attention to Detail",
+    "zh": "細心",
+    "explicit": "細心|細節|attention to detail|detail.oriented|meticulous",
+    "implicit": "eye for detail|注重精準"
+  },
+  {
+    "id": 9,
+    "name": "Responsibility",
+    "zh": "責任感",
+    "explicit": "責任感|有責任心|ownership mindset|accountability|sense of ownership",
+    "implicit": "take ownership|own .{1,50}end.to.end|independently manage|獨立完成|獨立作業"
+  },
+  {
+    "id": 10,
+    "name": "Critical Thinking",
+    "zh": "批判思考",
+    "explicit": "critical thinking|批判思考|批判性思考|think critically",
+    "implicit": "challenge assumptions|evaluate trade.offs|辨別真偽"
+  },
+  {
+    "id": 11,
+    "name": "Customer Focus",
+    "zh": "顧客導向",
+    "explicit": "customer.focused|customer.centric|以客戶為中心|顧客導向|customer obsession",
+    "implicit": "understand (?:our )?(?:customer|user) needs|釐清客戶需求|了解客戶需求|確認客戶需求"
+  },
+  {
+    "id": 12,
+    "name": "Resilience",
+    "zh": "抗壓與韌性",
+    "explicit": "抗壓|韌性|resilient mindset|personal resilience",
+    "implicit": "work under pressure|thrive under pressure|承受壓力"
+  },
+  {
+    "id": 13,
+    "name": "Creativity and Innovation",
+    "zh": "創造與創新",
+    "explicit": "creativity|creative thinking|創造力|創新思維|創意思考",
+    "implicit": "think outside|creative solutions|innovative solutions|發想解決方案"
+  }
+]

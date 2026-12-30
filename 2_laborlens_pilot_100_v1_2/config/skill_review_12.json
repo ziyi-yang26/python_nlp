@@ -1,0 +1,122 @@
+{
+  "note": "AI 依原文整理的開發檢查，非人工盲測。前七筆檢查零命中原因，另含五筆有舊技能的職缺。只計列出的技能與描述，不含 pcSkills。",
+  "skills": [
+    "SQL",
+    "Python",
+    "Linux",
+    "Git",
+    "VMware",
+    "Windows Server",
+    "AWS",
+    "Machine Learning",
+    "Test Automation",
+    "Data Processing",
+    "Model Development",
+    "Model Optimization",
+    "Model Operations",
+    "Requirements Analysis",
+    "Virtual Machine",
+    "Storage Management",
+    "Access Management",
+    "Domain Services",
+    "Cloud Resource Management",
+    "L1 Technical Support",
+    "Troubleshooting",
+    "System Inspection",
+    "Functional Testing",
+    "Integration Testing",
+    "Compatibility Testing",
+    "Stress Testing",
+    "Performance Testing",
+    "Reliability Testing",
+    "Test Planning",
+    "Test Case Design",
+    "Issue Tracking",
+    "Regression Testing",
+    "Feature Engineering",
+    "Data Cleaning"
+  ],
+  "positives": {
+    "J003": [
+      13,
+      14,
+      21
+    ],
+    "J012": [
+      10,
+      11,
+      12
+    ],
+    "J034": [
+      17,
+      18,
+      19,
+      21,
+      22
+    ],
+    "J035": [
+      15,
+      16,
+      21
+    ],
+    "J036": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "J038": [
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "J039": [
+      23,
+      24,
+      25,
+      29,
+      30,
+      31
+    ],
+    "J001": [
+      1,
+      10
+    ],
+    "J007": [
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      33,
+      34
+    ],
+    "J037": [
+      1,
+      2,
+      4,
+      9,
+      23,
+      26,
+      29,
+      30,
+      31,
+      32
+    ],
+    "J040": [
+      21
+    ],
+    "J041": [
+      3,
+      5,
+      6,
+      16,
+      19
+    ]
+  }
+}

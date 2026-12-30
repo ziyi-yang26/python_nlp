@@ -1,0 +1,7 @@
+# 本機 Python 3.12 核心分析環境，另需 NLTK 的 punkt_tab 英文資料。
+pyarrow==27.0.0
+pydantic==2.14.4
+numpy==2.5.4
+jieba==0.42.1
+nltk==3.10.4
+scikit-learn==1.10.0

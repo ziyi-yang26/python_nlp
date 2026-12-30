@@ -1,0 +1,747 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Certification": {
+      "additionalProperties": false,
+      "properties": {
+        "sentence_id": {
+          "title": "Sentence Id",
+          "type": "integer"
+        },
+        "section_id": {
+          "title": "Section Id",
+          "type": "integer"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        },
+        "evidence_start": {
+          "title": "Evidence Start",
+          "type": "integer"
+        },
+        "evidence_end": {
+          "title": "Evidence End",
+          "type": "integer"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "demand_level": {
+          "enum": [
+            "REQUIRED",
+            "MENTIONED",
+            "PREFERRED",
+            "EXCLUDED"
+          ],
+          "title": "Demand Level",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence_id",
+        "section_id",
+        "section",
+        "evidence",
+        "evidence_start",
+        "evidence_end",
+        "name",
+        "demand_level"
+      ],
+      "title": "Certification",
+      "type": "object"
+    },
+    "Classification": {
+      "additionalProperties": false,
+      "properties": {
+        "category_id": {
+          "maximum": 17,
+          "minimum": 1,
+          "title": "Category Id",
+          "type": "integer"
+        },
+        "category_name": {
+          "title": "Category Name",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "method": {
+          "const": "AI_SILVER",
+          "title": "Method",
+          "type": "string"
+        },
+        "seniority": {
+          "title": "Seniority",
+          "type": "string"
+        }
+      },
+      "required": [
+        "category_id",
+        "category_name",
+        "reason",
+        "method",
+        "seniority"
+      ],
+      "title": "Classification",
+      "type": "object"
+    },
+    "Qualification": {
+      "additionalProperties": false,
+      "properties": {
+        "minimum_degree": {
+          "enum": [
+            "UNKNOWN",
+            "NO_REQUIREMENT",
+            "HIGH_SCHOOL",
+            "ASSOCIATE",
+            "BACHELOR",
+            "MASTER",
+            "DOCTORATE"
+          ],
+          "title": "Minimum Degree",
+          "type": "string"
+        },
+        "education_evidence": {
+          "title": "Education Evidence",
+          "type": "string"
+        },
+        "majors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Majors",
+          "type": "array"
+        },
+        "certifications": {
+          "items": {
+            "$ref": "#/$defs/Certification"
+          },
+          "title": "Certifications",
+          "type": "array"
+        },
+        "experience": {
+          "items": {
+            "$ref": "#/$defs/Years"
+          },
+          "title": "Experience",
+          "type": "array"
+        },
+        "minimum_years": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Minimum Years"
+        },
+        "maximum_years": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Maximum Years"
+        },
+        "years_status": {
+          "enum": [
+            "MINIMUM",
+            "NO_REQUIREMENT",
+            "UNKNOWN"
+          ],
+          "title": "Years Status",
+          "type": "string"
+        },
+        "years_basis": {
+          "enum": [
+            "CODE_104",
+            "TEXT",
+            "UNKNOWN"
+          ],
+          "title": "Years Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "minimum_degree",
+        "education_evidence",
+        "majors",
+        "certifications",
+        "experience",
+        "minimum_years",
+        "maximum_years",
+        "years_status",
+        "years_basis"
+      ],
+      "title": "Qualification",
+      "type": "object"
+    },
+    "Skill": {
+      "additionalProperties": false,
+      "properties": {
+        "sentence_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sentence Id"
+        },
+        "section_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Section Id"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        },
+        "evidence_start": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evidence Start"
+        },
+        "evidence_end": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evidence End"
+        },
+        "skill_id": {
+          "title": "Skill Id",
+          "type": "string"
+        },
+        "skill_name_zh": {
+          "title": "Skill Name Zh",
+          "type": "string"
+        },
+        "skill_type": {
+          "enum": [
+            "TOOL",
+            "PLATFORM",
+            "METHOD",
+            "CAPABILITY"
+          ],
+          "title": "Skill Type",
+          "type": "string"
+        },
+        "dictionary_version": {
+          "title": "Dictionary Version",
+          "type": "string"
+        },
+        "skill_source": {
+          "enum": [
+            "DESCRIPTION",
+            "PC_SKILLS"
+          ],
+          "title": "Skill Source",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "enum": [
+              "DESCRIPTION",
+              "PC_SKILLS"
+            ],
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "confidence_level": {
+          "enum": [
+            "HIGH",
+            "MEDIUM"
+          ],
+          "title": "Confidence Level",
+          "type": "string"
+        },
+        "evidence_count": {
+          "title": "Evidence Count",
+          "type": "integer"
+        },
+        "pc_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pc Code"
+        },
+        "skill": {
+          "title": "Skill",
+          "type": "string"
+        },
+        "skill_group": {
+          "title": "Skill Group",
+          "type": "string"
+        },
+        "raw_skill": {
+          "title": "Raw Skill",
+          "type": "string"
+        },
+        "demand_level": {
+          "enum": [
+            "MENTIONED",
+            "REQUIRED",
+            "PREFERRED",
+            "UNSPECIFIED"
+          ],
+          "title": "Demand Level",
+          "type": "string"
+        },
+        "possible_alternative": {
+          "title": "Possible Alternative",
+          "type": "boolean"
+        },
+        "method": {
+          "enum": [
+            "REGEX",
+            "CONTEXT_RULE",
+            "EXACT_ALIAS"
+          ],
+          "title": "Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence_id",
+        "section_id",
+        "section",
+        "evidence",
+        "evidence_start",
+        "evidence_end",
+        "skill_id",
+        "skill_name_zh",
+        "skill_type",
+        "dictionary_version",
+        "skill_source",
+        "sources",
+        "confidence_level",
+        "evidence_count",
+        "pc_code",
+        "skill",
+        "skill_group",
+        "raw_skill",
+        "demand_level",
+        "possible_alternative",
+        "method"
+      ],
+      "title": "Skill",
+      "type": "object"
+    },
+    "Soft": {
+      "additionalProperties": false,
+      "properties": {
+        "sentence_id": {
+          "title": "Sentence Id",
+          "type": "integer"
+        },
+        "section_id": {
+          "title": "Section Id",
+          "type": "integer"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        },
+        "evidence_start": {
+          "title": "Evidence Start",
+          "type": "integer"
+        },
+        "evidence_end": {
+          "title": "Evidence End",
+          "type": "integer"
+        },
+        "soft_skill_id": {
+          "maximum": 13,
+          "minimum": 1,
+          "title": "Soft Skill Id",
+          "type": "integer"
+        },
+        "soft_skill": {
+          "title": "Soft Skill",
+          "type": "string"
+        },
+        "evidence_type": {
+          "enum": [
+            "IMPLICIT",
+            "EXPLICIT"
+          ],
+          "title": "Evidence Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence_id",
+        "section_id",
+        "section",
+        "evidence",
+        "evidence_start",
+        "evidence_end",
+        "soft_skill_id",
+        "soft_skill",
+        "evidence_type"
+      ],
+      "title": "Soft",
+      "type": "object"
+    },
+    "Source104": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "optionEdu": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Optionedu"
+        },
+        "period": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Period"
+        },
+        "remoteWorkType": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Remoteworktype"
+        },
+        "jobRo": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Jobro"
+        },
+        "degree": {
+          "title": "Degree",
+          "type": "string"
+        },
+        "period_status": {
+          "enum": [
+            "MINIMUM",
+            "NO_REQUIREMENT",
+            "UNKNOWN"
+          ],
+          "title": "Period Status",
+          "type": "string"
+        },
+        "years": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Years"
+        },
+        "remote_hint": {
+          "enum": [
+            "UNKNOWN",
+            "REMOTE",
+            "HYBRID"
+          ],
+          "title": "Remote Hint",
+          "type": "string"
+        },
+        "hours_hint": {
+          "enum": [
+            "UNKNOWN",
+            "FULL_TIME",
+            "PART_TIME"
+          ],
+          "title": "Hours Hint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "optionEdu",
+        "period",
+        "remoteWorkType",
+        "jobRo",
+        "degree",
+        "period_status",
+        "years",
+        "remote_hint",
+        "hours_hint"
+      ],
+      "title": "Source104",
+      "type": "object"
+    },
+    "Work": {
+      "additionalProperties": false,
+      "properties": {
+        "work_mode": {
+          "enum": [
+            "REMOTE",
+            "ON_SITE",
+            "HYBRID",
+            "UNKNOWN"
+          ],
+          "title": "Work Mode",
+          "type": "string"
+        },
+        "mode_evidence": {
+          "title": "Mode Evidence",
+          "type": "string"
+        },
+        "employment_type": {
+          "enum": [
+            "FULL_TIME",
+            "PART_TIME",
+            "CONTRACT",
+            "INTERNSHIP",
+            "UNKNOWN"
+          ],
+          "title": "Employment Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "work_mode",
+        "mode_evidence",
+        "employment_type"
+      ],
+      "title": "Work",
+      "type": "object"
+    },
+    "Years": {
+      "additionalProperties": false,
+      "properties": {
+        "minimum": {
+          "title": "Minimum",
+          "type": "integer"
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Maximum"
+        },
+        "kind": {
+          "enum": [
+            "RELATED",
+            "SPECIFIC",
+            "ALTERNATIVE",
+            "PREFERRED"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "TEXT",
+            "CODE_104"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum",
+        "kind",
+        "basis",
+        "evidence"
+      ],
+      "title": "Years",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "source_104": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Source104"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "job_uid": {
+      "title": "Job Uid",
+      "type": "string"
+    },
+    "ref": {
+      "title": "Ref",
+      "type": "string"
+    },
+    "platform": {
+      "enum": [
+        "104",
+        "HF"
+      ],
+      "title": "Platform",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "classification": {
+      "$ref": "#/$defs/Classification"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "input_hash": {
+      "title": "Input Hash",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "COMPLETED",
+        "OUT_OF_SCOPE"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "hard_skills": {
+      "items": {
+        "$ref": "#/$defs/Skill"
+      },
+      "title": "Hard Skills",
+      "type": "array"
+    },
+    "soft_skills": {
+      "items": {
+        "$ref": "#/$defs/Soft"
+      },
+      "title": "Soft Skills",
+      "type": "array"
+    },
+    "qualification": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Qualification"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "work": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Work"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "review": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Review",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source_104",
+    "job_uid",
+    "ref",
+    "platform",
+    "source",
+    "title",
+    "classification",
+    "schema_version",
+    "input_hash",
+    "status",
+    "hard_skills",
+    "soft_skills",
+    "qualification",
+    "work",
+    "review"
+  ],
+  "title": "Job",
+  "type": "object"
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Certification": {
+      "additionalProperties": false,
+      "properties": {
+        "sentence_id": {
+          "title": "Sentence Id",
+          "type": "integer"
+        },
+        "section_id": {
+          "title": "Section Id",
+          "type": "integer"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        },
+        "evidence_start": {
+          "title": "Evidence Start",
+          "type": "integer"
+        },
+        "evidence_end": {
+          "title": "Evidence End",
+          "type": "integer"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "demand_level": {
+          "enum": [
+            "REQUIRED",
+            "MENTIONED",
+            "PREFERRED",
+            "EXCLUDED"
+          ],
+          "title": "Demand Level",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sentence_id",
+        "section_id",
+        "section",
+        "evidence",
+        "evidence_start",
+        "evidence_end",
+        "name",
+        "demand_level"
+      ],
+      "title": "Certification",
+      "type": "object"
+    },
+    "Years": {
+      "additionalProperties": false,
+      "properties": {
+        "minimum": {
+          "title": "Minimum",
+          "type": "integer"
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Maximum"
+        },
+        "kind": {
+          "enum": [
+            "RELATED",
+            "SPECIFIC",
+            "ALTERNATIVE",
+            "PREFERRED"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "TEXT",
+            "CODE_ESTIMATE"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum",
+        "kind",
+        "basis",
+        "evidence"
+      ],
+      "title": "Years",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "minimum_degree": {
+      "enum": [
+        "UNKNOWN",
+        "NO_REQUIREMENT",
+        "HIGH_SCHOOL",
+        "ASSOCIATE",
+        "BACHELOR",
+        "MASTER",
+        "DOCTORATE"
+      ],
+      "title": "Minimum Degree",
+      "type": "string"
+    },
+    "education_evidence": {
+      "title": "Education Evidence",
+      "type": "string"
+    },
+    "majors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Majors",
+      "type": "array"
+    },
+    "certifications": {
+      "items": {
+        "$ref": "#/$defs/Certification"
+      },
+      "title": "Certifications",
+      "type": "array"
+    },
+    "experience": {
+      "items": {
+        "$ref": "#/$defs/Years"
+      },
+      "title": "Experience",
+      "type": "array"
+    },
+    "minimum_years": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Minimum Years"
+    },
+    "maximum_years": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Maximum Years"
+    },
+    "years_basis": {
+      "title": "Years Basis",
+      "type": "string"
+    }
+  },
+  "required": [
+    "minimum_degree",
+    "education_evidence",
+    "majors",
+    "certifications",
+    "experience",
+    "minimum_years",
+    "maximum_years",
+    "years_basis"
+  ],
+  "title": "Qualification",
+  "type": "object"
+}

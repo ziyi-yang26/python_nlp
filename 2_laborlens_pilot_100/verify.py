@@ -1,0 +1,93 @@
+"""驗證本批的檔案、原文位置、切分、分母、四主題與試算表。用 python3 -B verify.py 執行。"""
+from pathlib import Path
+from collections import Counter,defaultdict
+from zipfile import ZipFile
+from xml.etree import ElementTree as ET
+import json
+import pyarrow.parquet as pq
+from src.sample_data import BASE, load_json, save_json, digest
+from src.schema import Job
+
+def lines(name):
+    return list(map(json.loads,(BASE/f'results/json/{name}.jsonl').read_text().splitlines()))
+
+def table(name):
+    return pq.read_table(BASE/f'{name}.parquet').to_pylist()
+
+def verify():
+    if not __debug__:
+        raise RuntimeError('驗證不可使用 -O，請保留斷言檢查')
+    data={r['ref']:r for r in table('data/sampled_100')}
+    jobs=lines('job_analysis')
+    assert len(jobs)==len(data)==100 and {r['ref'] for r in jobs}==set(data)
+    assert Counter(j['platform'] for j in jobs)=={'104':50,'HF':50}
+    assert len({r['job_uid'] for r in jobs})==len({r['input_hash'] for r in jobs})==100
+    assert {j['classification']['category_id'] for j in jobs}==set(range(1,18))
+    n_evidence=0
+    for j in jobs:
+        Job.model_validate(j)
+        r=data[j['ref']]
+        assert r['clean'].strip() and r['job_uid']==j['job_uid'] and digest(r['clean'])==j['input_hash']
+        if j['classification']['category_id']>15:
+            assert j['status']=='OUT_OF_SCOPE' and j['work'] is None and j['qualification'] is None
+            assert not j['hard_skills'] and not j['soft_skills']
+            continue
+        assert j['status']=='COMPLETED' and j['work'] and j['qualification']
+        q=j['qualification']
+        for item in j['hard_skills']+j['soft_skills']+q['certifications']:
+            assert item['evidence']==r['clean'][item['evidence_start']:item['evidence_end']]
+            if 'raw_skill' in item:
+                assert item['raw_skill'] in item['evidence']
+            n_evidence+=1
+        for y in q['experience']:
+            assert y['evidence'] in r['clean'] or y['evidence']=='period='+str(r['period'])
+        edu=q['education_evidence']
+        assert edu in r['clean'] or edu=='optionEdu='+str(r['edu'])
+        w=j['work']['mode_evidence']
+        assert w in '\n'.join([r['title'],r['location'] or '',r['clean']]) or w=='remoteWorkType='+str(r['remote_code']) or (w=='remote=True' and r['remote'])
+    use=[j for j in jobs if j['status']=='COMPLETED']
+    assert len(use)==89
+    for key,field in [('hard_skills','skill'),('soft_skills','soft_skill')]:
+        detail=table('results/parquet/job_'+key)
+        pairs={(i['job_uid'],i[field]) for i in detail}
+        assert pairs=={(j['job_uid'],x[field]) for j in use for x in j[key]} and len(pairs)==len(detail)
+        counts=Counter(i[field] for i in detail)
+        totals={i['value']:i['count'] for i in table('results/parquet/analysis_summary') if i['group']=='all' and i['field']==key and i['n']==89}
+        assert totals==counts
+    sent={(s['job_uid'],s['sentence_id']):s for s in table('data/sentences')}
+    tasks=lines('kaggle_input')
+    assert len(tasks)==len({(a['job_uid'],a['sentence_id']) for a in tasks})==571
+    for a in tasks:
+        assert a['text']==sent[a['job_uid'],a['sentence_id']]['text']
+    folds=defaultdict(set)
+    pred=table('results/parquet/cv_predictions')
+    for x in pred:
+        folds[x['task'],x['group']].add(x['fold'])
+    assert all(len(v)==1 for v in folds.values())
+    for metric in load_json(BASE/'results/metrics.json'):
+        cl=metric['classes']
+        pairs=Counter((x['reference'],x[metric['method'].lower()]) for x in pred if x['task']==metric['task'])
+        assert [[pairs[a,b] for b in cl] for a in cl]==metric['matrix']
+    # 混淆矩陣固定保留四個類別，即使該類在抽查中沒有樣本。
+    matrix={}
+    for field in ('mode','degree'):
+        vals=Counter((x['truth'],x['pred']) for x in load_json(BASE/'results/audit.json')['details'] if x['task']==field)
+        labels=['REMOTE','HYBRID','ON_SITE','UNKNOWN'] if field=='mode' else sorted({v for pair in vals for v in pair})
+        matrix[field]=dict(labels=labels,counts=[[vals[a,b] for b in labels] for a in labels])
+    # 讀取 Excel 儲存格快取，確認工作表能在不重算時顯示正確筆數。
+    book=BASE/'reports/四主題分析與複核.xlsx'
+    if book.exists():
+        with ZipFile(book) as z:
+            assert z.testzip() is None
+            for i in range(1,15):
+                sheet=ET.fromstring(z.read(f'xl/worksheets/sheet{i}.xml'))
+                assert not sheet.findall('.//{*}c[@t="e"]')
+                if i==1:
+                    assert [int(float(sheet.find(f'.//{{*}}c[@r="C{m}"]/{{*}}v').text)) for m in range(6,19)]==[100,89,29,33,23,61,28,9,61,13,13,6,57]
+    result=dict(jobs=len(jobs),in_scope=len(use),evidence_offsets=n_evidence,skill_sentences=len(tasks),
+                grouped_predictions=len(pred),audit_matrices=matrix,excel_checked=book.exists())
+    save_json(BASE/'results/verification.json',result)
+    print(result)
+
+if __name__=='__main__':
+    verify()

@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "optionEdu": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Optionedu"
+    },
+    "period": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Period"
+    },
+    "remoteWorkType": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Remoteworktype"
+    },
+    "jobRo": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Jobro"
+    },
+    "degree": {
+      "title": "Degree",
+      "type": "string"
+    },
+    "period_status": {
+      "enum": [
+        "MINIMUM",
+        "NO_REQUIREMENT",
+        "UNKNOWN"
+      ],
+      "title": "Period Status",
+      "type": "string"
+    },
+    "years": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Years"
+    },
+    "remote_hint": {
+      "enum": [
+        "UNKNOWN",
+        "REMOTE",
+        "HYBRID"
+      ],
+      "title": "Remote Hint",
+      "type": "string"
+    },
+    "hours_hint": {
+      "enum": [
+        "UNKNOWN",
+        "FULL_TIME",
+        "PART_TIME"
+      ],
+      "title": "Hours Hint",
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "optionEdu",
+    "period",
+    "remoteWorkType",
+    "jobRo",
+    "degree",
+    "period_status",
+    "years",
+    "remote_hint",
+    "hours_hint"
+  ],
+  "title": "Source104",
+  "type": "object"
+}

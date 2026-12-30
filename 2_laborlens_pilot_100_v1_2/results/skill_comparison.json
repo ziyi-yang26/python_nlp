@@ -1,0 +1,8099 @@
+{
+  "stats": [
+    {
+      "group": "ALL",
+      "scope": "before",
+      "n": 89,
+      "hits": 82,
+      "rate": 0.9213483146067416,
+      "pairs": 652,
+      "tool_jobs": 74,
+      "distinct": 136,
+      "levels": {
+        "MENTIONED": 176,
+        "REQUIRED": 348,
+        "PREFERRED": 128
+      },
+      "types": {
+        "TOOL": 295,
+        "METHOD": 188,
+        "PLATFORM": 169
+      }
+    },
+    {
+      "group": "ALL",
+      "scope": "description",
+      "n": 89,
+      "hits": 89,
+      "rate": 1.0,
+      "pairs": 788,
+      "tool_jobs": 75,
+      "distinct": 178,
+      "levels": {
+        "MENTIONED": 273,
+        "REQUIRED": 382,
+        "PREFERRED": 133
+      },
+      "types": {
+        "CAPABILITY": 87,
+        "TOOL": 302,
+        "METHOD": 224,
+        "PLATFORM": 175
+      }
+    },
+    {
+      "group": "ALL",
+      "scope": "combined",
+      "n": 89,
+      "hits": 89,
+      "rate": 1.0,
+      "pairs": 898,
+      "tool_jobs": 81,
+      "distinct": 192,
+      "levels": {
+        "MENTIONED": 273,
+        "UNSPECIFIED": 110,
+        "REQUIRED": 382,
+        "PREFERRED": 133
+      },
+      "types": {
+        "CAPABILITY": 87,
+        "TOOL": 371,
+        "PLATFORM": 203,
+        "METHOD": 237
+      }
+    },
+    {
+      "group": "104",
+      "scope": "before",
+      "n": 44,
+      "hits": 37,
+      "rate": 0.8409090909090909,
+      "pairs": 236,
+      "tool_jobs": 31,
+      "distinct": 92,
+      "levels": {
+        "MENTIONED": 106,
+        "REQUIRED": 93,
+        "PREFERRED": 37
+      },
+      "types": {
+        "TOOL": 105,
+        "METHOD": 69,
+        "PLATFORM": 62
+      }
+    },
+    {
+      "group": "104",
+      "scope": "description",
+      "n": 44,
+      "hits": 44,
+      "rate": 1.0,
+      "pairs": 334,
+      "tool_jobs": 32,
+      "distinct": 129,
+      "levels": {
+        "MENTIONED": 187,
+        "REQUIRED": 105,
+        "PREFERRED": 42
+      },
+      "types": {
+        "CAPABILITY": 65,
+        "TOOL": 108,
+        "METHOD": 95,
+        "PLATFORM": 66
+      }
+    },
+    {
+      "group": "104",
+      "scope": "combined",
+      "n": 44,
+      "hits": 44,
+      "rate": 1.0,
+      "pairs": 444,
+      "tool_jobs": 38,
+      "distinct": 150,
+      "levels": {
+        "MENTIONED": 187,
+        "UNSPECIFIED": 110,
+        "REQUIRED": 105,
+        "PREFERRED": 42
+      },
+      "types": {
+        "CAPABILITY": 65,
+        "TOOL": 177,
+        "PLATFORM": 94,
+        "METHOD": 108
+      }
+    },
+    {
+      "group": "HF",
+      "scope": "before",
+      "n": 45,
+      "hits": 45,
+      "rate": 1.0,
+      "pairs": 416,
+      "tool_jobs": 43,
+      "distinct": 118,
+      "levels": {
+        "REQUIRED": 255,
+        "PREFERRED": 91,
+        "MENTIONED": 70
+      },
+      "types": {
+        "TOOL": 190,
+        "PLATFORM": 107,
+        "METHOD": 119
+      }
+    },
+    {
+      "group": "HF",
+      "scope": "description",
+      "n": 45,
+      "hits": 45,
+      "rate": 1.0,
+      "pairs": 454,
+      "tool_jobs": 43,
+      "distinct": 137,
+      "levels": {
+        "MENTIONED": 86,
+        "REQUIRED": 277,
+        "PREFERRED": 91
+      },
+      "types": {
+        "PLATFORM": 109,
+        "TOOL": 194,
+        "METHOD": 129,
+        "CAPABILITY": 22
+      }
+    },
+    {
+      "group": "HF",
+      "scope": "combined",
+      "n": 45,
+      "hits": 45,
+      "rate": 1.0,
+      "pairs": 454,
+      "tool_jobs": 43,
+      "distinct": 137,
+      "levels": {
+        "MENTIONED": 86,
+        "REQUIRED": 277,
+        "PREFERRED": 91
+      },
+      "types": {
+        "PLATFORM": 109,
+        "TOOL": 194,
+        "METHOD": 129,
+        "CAPABILITY": 22
+      }
+    }
+  ],
+  "changes": [
+    {
+      "ref": "J001",
+      "platform": "104",
+      "before": 1,
+      "description": 2,
+      "combined": 3,
+      "added": [
+        "Data Processing"
+      ],
+      "removed": [],
+      "pc_only": [
+        "SQL Server"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J002",
+      "platform": "104",
+      "before": 3,
+      "description": 3,
+      "combined": 7,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "Google Analytics",
+        "Looker Studio",
+        "MySQL",
+        "Python"
+      ],
+      "shared": [
+        "Tableau"
+      ]
+    },
+    {
+      "ref": "J003",
+      "platform": "104",
+      "before": 0,
+      "description": 3,
+      "combined": 10,
+      "added": [
+        "Model Operations",
+        "Requirements Analysis",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "PostgreSQL",
+        "Python",
+        "R",
+        "SQL Server"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J004",
+      "platform": "104",
+      "before": 8,
+      "description": 8,
+      "combined": 30,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "ASP.NET",
+        "C",
+        "CSS",
+        "ChatGPT",
+        "DNS",
+        "Firebase",
+        "Git",
+        "GitHub",
+        "HTTP",
+        "Java",
+        "JavaScript",
+        "LLM",
+        "Looker Studio",
+        "MySQL",
+        "Node.js",
+        "PHP",
+        "Power BI",
+        "SEO",
+        "SQL Server",
+        "SaaS",
+        "Scrum",
+        "Socket"
+      ],
+      "shared": [
+        "AWS",
+        "Azure",
+        "C#",
+        "C++",
+        "IIS",
+        "Python"
+      ]
+    },
+    {
+      "ref": "J005",
+      "platform": "104",
+      "before": 5,
+      "description": 7,
+      "combined": 10,
+      "added": [
+        "Access Management",
+        "Requirements Analysis"
+      ],
+      "removed": [],
+      "pc_only": [
+        "AWS",
+        "Git",
+        "Python"
+      ],
+      "shared": [
+        "Apache Spark"
+      ]
+    },
+    {
+      "ref": "J006",
+      "platform": "104",
+      "before": 15,
+      "description": 17,
+      "combined": 18,
+      "added": [
+        "GitHub Copilot",
+        "OOP"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Linux"
+      ],
+      "shared": [
+        "Angular",
+        "Node.js"
+      ]
+    },
+    {
+      "ref": "J007",
+      "platform": "104",
+      "before": 1,
+      "description": 8,
+      "combined": 9,
+      "added": [
+        "Data Cleaning",
+        "Data Processing",
+        "Feature Engineering",
+        "Model Development",
+        "Model Operations",
+        "Model Optimization",
+        "Requirements Analysis"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Python"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J008",
+      "platform": "104",
+      "before": 2,
+      "description": 2,
+      "combined": 5,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "LLM",
+        "MLOps",
+        "PyTorch"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J009",
+      "platform": "104",
+      "before": 4,
+      "description": 5,
+      "combined": 10,
+      "added": [
+        "Data Cleaning"
+      ],
+      "removed": [],
+      "pc_only": [
+        "C",
+        "C#",
+        "C++",
+        "Linux",
+        "Python"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J010",
+      "platform": "104",
+      "before": 1,
+      "description": 1,
+      "combined": 1,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J011",
+      "platform": "104",
+      "before": 3,
+      "description": 3,
+      "combined": 10,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "C",
+        "C#",
+        "C++",
+        "Linux",
+        "MATLAB",
+        "OOP",
+        "Python"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J012",
+      "platform": "104",
+      "before": 0,
+      "description": 3,
+      "combined": 3,
+      "added": [
+        "Data Processing",
+        "Model Development",
+        "Model Optimization"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J014",
+      "platform": "104",
+      "before": 2,
+      "description": 3,
+      "combined": 8,
+      "added": [
+        "Model Development"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Git",
+        "MLOps",
+        "PyTorch",
+        "Python",
+        "TensorFlow"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J016",
+      "platform": "104",
+      "before": 8,
+      "description": 12,
+      "combined": 12,
+      "added": [
+        "Data Processing",
+        "Issue Tracking",
+        "Requirements Analysis",
+        "System Maintenance"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J017",
+      "platform": "104",
+      "before": 7,
+      "description": 8,
+      "combined": 8,
+      "added": [
+        "Data Processing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J018",
+      "platform": "104",
+      "before": 12,
+      "description": 15,
+      "combined": 18,
+      "added": [
+        "Access Management",
+        "Data Processing",
+        "SaaS"
+      ],
+      "removed": [],
+      "pc_only": [
+        "MySQL",
+        "SQL Server",
+        "Spring"
+      ],
+      "shared": [
+        "ASP.NET",
+        "C#",
+        "Git",
+        "Java",
+        "Python"
+      ]
+    },
+    {
+      "ref": "J019",
+      "platform": "104",
+      "before": 1,
+      "description": 1,
+      "combined": 1,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J020",
+      "platform": "104",
+      "before": 11,
+      "description": 12,
+      "combined": 12,
+      "added": [
+        "GitHub"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J021",
+      "platform": "104",
+      "before": 5,
+      "description": 7,
+      "combined": 10,
+      "added": [
+        "Data Processing",
+        "SaaS"
+      ],
+      "removed": [],
+      "pc_only": [
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "shared": [
+        "Git",
+        "React",
+        "Vue"
+      ]
+    },
+    {
+      "ref": "J022",
+      "platform": "104",
+      "before": 12,
+      "description": 13,
+      "combined": 13,
+      "added": [
+        "OOP"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": [
+        "ASP.NET",
+        "C#",
+        "CSS",
+        "Git",
+        "JavaScript"
+      ]
+    },
+    {
+      "ref": "J023",
+      "platform": "104",
+      "before": 9,
+      "description": 10,
+      "combined": 15,
+      "added": [
+        "Requirements Analysis"
+      ],
+      "removed": [],
+      "pc_only": [
+        "CSS",
+        "Git",
+        "HTML",
+        "JavaScript",
+        "React"
+      ],
+      "shared": [
+        "GCP",
+        "Go",
+        "Kubernetes",
+        "MySQL",
+        "Vue"
+      ]
+    },
+    {
+      "ref": "J024",
+      "platform": "104",
+      "before": 6,
+      "description": 6,
+      "combined": 19,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "AWS",
+        "Android",
+        "Django",
+        "Git",
+        "GitHub",
+        "JavaScript",
+        "MySQL",
+        "PostgreSQL",
+        "Python",
+        "Shell",
+        "Spring",
+        "Vue",
+        "jQuery"
+      ],
+      "shared": [
+        "Java"
+      ]
+    },
+    {
+      "ref": "J025",
+      "platform": "104",
+      "before": 1,
+      "description": 1,
+      "combined": 10,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "Android",
+        "C",
+        "C++",
+        "Excel",
+        "Git",
+        "Java",
+        "Kotlin",
+        "Linux",
+        "Microsoft Word"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J026",
+      "platform": "104",
+      "before": 5,
+      "description": 6,
+      "combined": 6,
+      "added": [
+        "Access Management"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J027",
+      "platform": "104",
+      "before": 23,
+      "description": 27,
+      "combined": 27,
+      "added": [
+        "Server Administration",
+        "System Maintenance",
+        "Virtual Machine",
+        "Virtualization"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": [
+        "AWS",
+        "Git",
+        "Jenkins",
+        "Kubernetes",
+        "Linux",
+        "Shell"
+      ]
+    },
+    {
+      "ref": "J028",
+      "platform": "104",
+      "before": 3,
+      "description": 4,
+      "combined": 5,
+      "added": [
+        "Virtual Machine"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Python"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J029",
+      "platform": "104",
+      "before": 10,
+      "description": 11,
+      "combined": 13,
+      "added": [
+        "System Maintenance"
+      ],
+      "removed": [],
+      "pc_only": [
+        "MySQL",
+        "PostgreSQL"
+      ],
+      "shared": [
+        "DNS",
+        "Linux",
+        "TCP/IP"
+      ]
+    },
+    {
+      "ref": "J030",
+      "platform": "104",
+      "before": 12,
+      "description": 12,
+      "combined": 12,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J031",
+      "platform": "104",
+      "before": 6,
+      "description": 7,
+      "combined": 7,
+      "added": [
+        "Database Administration"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J032",
+      "platform": "104",
+      "before": 2,
+      "description": 3,
+      "combined": 3,
+      "added": [
+        "Database Administration"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": [
+        "PL/SQL"
+      ]
+    },
+    {
+      "ref": "J033",
+      "platform": "104",
+      "before": 1,
+      "description": 2,
+      "combined": 2,
+      "added": [
+        "Database Administration"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J034",
+      "platform": "104",
+      "before": 0,
+      "description": 9,
+      "combined": 9,
+      "added": [
+        "Access Management",
+        "Backup Management",
+        "Cloud Resource Management",
+        "Database Administration",
+        "Domain Services",
+        "Server Administration",
+        "System Inspection",
+        "Troubleshooting",
+        "Virtualization"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J035",
+      "platform": "104",
+      "before": 0,
+      "description": 5,
+      "combined": 6,
+      "added": [
+        "Data Center Operations",
+        "Storage Management",
+        "System Maintenance",
+        "Troubleshooting",
+        "Virtual Machine"
+      ],
+      "removed": [],
+      "pc_only": [
+        "Windows Server"
+      ],
+      "shared": [
+        "Virtual Machine"
+      ]
+    },
+    {
+      "ref": "J036",
+      "platform": "104",
+      "before": 0,
+      "description": 5,
+      "combined": 5,
+      "added": [
+        "Functional Testing",
+        "L1 Technical Support",
+        "System Inspection",
+        "System Maintenance",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J037",
+      "platform": "104",
+      "before": 9,
+      "description": 17,
+      "combined": 17,
+      "added": [
+        "Black Box Testing",
+        "Functional Testing",
+        "Go",
+        "Issue Tracking",
+        "Regression Testing",
+        "Stress Testing",
+        "Test Case Design",
+        "Test Planning"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J038",
+      "platform": "104",
+      "before": 0,
+      "description": 8,
+      "combined": 12,
+      "added": [
+        "Compatibility Testing",
+        "Functional Testing",
+        "Performance Testing",
+        "Reliability Testing",
+        "Stress Testing",
+        "Test Case Design",
+        "Test Environment Maintenance",
+        "Test Planning"
+      ],
+      "removed": [],
+      "pc_only": [
+        "LDAP",
+        "Linux",
+        "SSH",
+        "VMware"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J039",
+      "platform": "104",
+      "before": 0,
+      "description": 6,
+      "combined": 6,
+      "added": [
+        "Compatibility Testing",
+        "Functional Testing",
+        "Integration Testing",
+        "Issue Tracking",
+        "Test Case Design",
+        "Test Planning"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J040",
+      "platform": "104",
+      "before": 1,
+      "description": 2,
+      "combined": 2,
+      "added": [
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J041",
+      "platform": "104",
+      "before": 8,
+      "description": 13,
+      "combined": 13,
+      "added": [
+        "Cloud Resource Management",
+        "Data Center Operations",
+        "Server Administration",
+        "Storage Management",
+        "Virtualization"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J042",
+      "platform": "104",
+      "before": 2,
+      "description": 2,
+      "combined": 2,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J043",
+      "platform": "104",
+      "before": 18,
+      "description": 20,
+      "combined": 20,
+      "added": [
+        "AWS",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J044",
+      "platform": "104",
+      "before": 14,
+      "description": 14,
+      "combined": 23,
+      "added": [],
+      "removed": [],
+      "pc_only": [
+        "Git",
+        "GitHub",
+        "Kubernetes",
+        "PL/SQL",
+        "PostgreSQL",
+        "Power BI",
+        "PyTorch",
+        "SQL Server",
+        "TensorFlow"
+      ],
+      "shared": [
+        "Python"
+      ]
+    },
+    {
+      "ref": "J045",
+      "platform": "104",
+      "before": 2,
+      "description": 5,
+      "combined": 6,
+      "added": [
+        "Data Center Operations",
+        "Storage Management",
+        "Virtualization"
+      ],
+      "removed": [],
+      "pc_only": [
+        "JavaScript"
+      ],
+      "shared": []
+    },
+    {
+      "ref": "J048",
+      "platform": "104",
+      "before": 3,
+      "description": 6,
+      "combined": 6,
+      "added": [
+        "Backup Management",
+        "Storage Management",
+        "Virtualization"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J051",
+      "platform": "HF",
+      "before": 5,
+      "description": 6,
+      "combined": 6,
+      "added": [
+        "Android"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J052",
+      "platform": "HF",
+      "before": 4,
+      "description": 4,
+      "combined": 4,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J053",
+      "platform": "HF",
+      "before": 8,
+      "description": 8,
+      "combined": 8,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J054",
+      "platform": "HF",
+      "before": 11,
+      "description": 12,
+      "combined": 12,
+      "added": [
+        "Data Processing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J055",
+      "platform": "HF",
+      "before": 12,
+      "description": 13,
+      "combined": 13,
+      "added": [
+        "GitHub Copilot"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J056",
+      "platform": "HF",
+      "before": 15,
+      "description": 16,
+      "combined": 16,
+      "added": [
+        "Data Processing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J057",
+      "platform": "HF",
+      "before": 6,
+      "description": 6,
+      "combined": 6,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J058",
+      "platform": "HF",
+      "before": 2,
+      "description": 2,
+      "combined": 2,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J059",
+      "platform": "HF",
+      "before": 15,
+      "description": 15,
+      "combined": 15,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J060",
+      "platform": "HF",
+      "before": 12,
+      "description": 12,
+      "combined": 12,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J061",
+      "platform": "HF",
+      "before": 13,
+      "description": 14,
+      "combined": 14,
+      "added": [
+        "Access Management"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J062",
+      "platform": "HF",
+      "before": 11,
+      "description": 11,
+      "combined": 11,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J063",
+      "platform": "HF",
+      "before": 3,
+      "description": 3,
+      "combined": 3,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J064",
+      "platform": "HF",
+      "before": 5,
+      "description": 5,
+      "combined": 5,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J065",
+      "platform": "HF",
+      "before": 1,
+      "description": 1,
+      "combined": 1,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J066",
+      "platform": "HF",
+      "before": 9,
+      "description": 9,
+      "combined": 9,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J067",
+      "platform": "HF",
+      "before": 5,
+      "description": 5,
+      "combined": 5,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J068",
+      "platform": "HF",
+      "before": 23,
+      "description": 24,
+      "combined": 24,
+      "added": [
+        "Data Processing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J069",
+      "platform": "HF",
+      "before": 10,
+      "description": 10,
+      "combined": 10,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J070",
+      "platform": "HF",
+      "before": 3,
+      "description": 3,
+      "combined": 3,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J071",
+      "platform": "HF",
+      "before": 10,
+      "description": 12,
+      "combined": 12,
+      "added": [
+        "Integration Testing",
+        "SEO"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J072",
+      "platform": "HF",
+      "before": 10,
+      "description": 11,
+      "combined": 11,
+      "added": [
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J073",
+      "platform": "HF",
+      "before": 11,
+      "description": 11,
+      "combined": 11,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J074",
+      "platform": "HF",
+      "before": 9,
+      "description": 9,
+      "combined": 9,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J075",
+      "platform": "HF",
+      "before": 8,
+      "description": 10,
+      "combined": 10,
+      "added": [
+        "SaaS",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J076",
+      "platform": "HF",
+      "before": 32,
+      "description": 36,
+      "combined": 36,
+      "added": [
+        "Access Management",
+        "HTTP",
+        "Server Administration",
+        "Virtual Machine"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J077",
+      "platform": "HF",
+      "before": 5,
+      "description": 6,
+      "combined": 6,
+      "added": [
+        "GitHub"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J078",
+      "platform": "HF",
+      "before": 19,
+      "description": 21,
+      "combined": 21,
+      "added": [
+        "Access Management",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J079",
+      "platform": "HF",
+      "before": 8,
+      "description": 8,
+      "combined": 8,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J080",
+      "platform": "HF",
+      "before": 1,
+      "description": 1,
+      "combined": 1,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J081",
+      "platform": "HF",
+      "before": 4,
+      "description": 4,
+      "combined": 4,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J082",
+      "platform": "HF",
+      "before": 2,
+      "description": 5,
+      "combined": 5,
+      "added": [
+        "Access Management",
+        "Database Administration",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J083",
+      "platform": "HF",
+      "before": 9,
+      "description": 9,
+      "combined": 9,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J084",
+      "platform": "HF",
+      "before": 2,
+      "description": 4,
+      "combined": 4,
+      "added": [
+        "Access Management",
+        "SaaS"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J085",
+      "platform": "HF",
+      "before": 13,
+      "description": 14,
+      "combined": 14,
+      "added": [
+        "GitHub"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J086",
+      "platform": "HF",
+      "before": 12,
+      "description": 16,
+      "combined": 16,
+      "added": [
+        "Access Management",
+        "ChatGPT",
+        "SaaS",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J087",
+      "platform": "HF",
+      "before": 7,
+      "description": 8,
+      "combined": 8,
+      "added": [
+        "Functional Testing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J088",
+      "platform": "HF",
+      "before": 6,
+      "description": 8,
+      "combined": 8,
+      "added": [
+        "Test Case Design",
+        "Test Planning"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J089",
+      "platform": "HF",
+      "before": 16,
+      "description": 18,
+      "combined": 18,
+      "added": [
+        "Integration Testing",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J090",
+      "platform": "HF",
+      "before": 11,
+      "description": 13,
+      "combined": 13,
+      "added": [
+        "LDAP",
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J091",
+      "platform": "HF",
+      "before": 8,
+      "description": 8,
+      "combined": 8,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J092",
+      "platform": "HF",
+      "before": 7,
+      "description": 8,
+      "combined": 8,
+      "added": [
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J093",
+      "platform": "HF",
+      "before": 13,
+      "description": 14,
+      "combined": 14,
+      "added": [
+        "Troubleshooting"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J094",
+      "platform": "HF",
+      "before": 8,
+      "description": 9,
+      "combined": 9,
+      "added": [
+        "Stress Testing"
+      ],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    },
+    {
+      "ref": "J095",
+      "platform": "HF",
+      "before": 12,
+      "description": 12,
+      "combined": 12,
+      "added": [],
+      "removed": [],
+      "pc_only": [],
+      "shared": []
+    }
+  ],
+  "checks": {
+    "before": {
+      "TN": 351,
+      "FN": 48,
+      "TP": 9,
+      "precision": 1.0,
+      "recall": 0.15789473684210525,
+      "f1": 0.2727272727272727
+    },
+    "description": {
+      "TN": 351,
+      "TP": 57,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "details": [
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Model Operations",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Requirements Analysis",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J003",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Model Development",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Model Optimization",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J012",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Access Management",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Domain Services",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Cloud Resource Management",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "System Inspection",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J034",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Virtual Machine",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Storage Management",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J035",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "L1 Technical Support",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "System Inspection",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J036",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Compatibility Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Stress Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Performance Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Reliability Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J038",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Integration Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Compatibility Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Issue Tracking",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J039",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "SQL",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J001",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Machine Learning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Model Development",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Model Optimization",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Model Operations",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Requirements Analysis",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Feature Engineering",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J007",
+      "skill": "Data Cleaning",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "SQL",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Python",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Git",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Test Automation",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Stress Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Issue Tracking",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Regression Testing",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J037",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J040",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Linux",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "VMware",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Windows Server",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Storage Management",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Cloud Resource Management",
+      "expected": true,
+      "found": false,
+      "result": "FN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "before",
+      "ref": "J041",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Model Operations",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Requirements Analysis",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J003",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Model Development",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Model Optimization",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J012",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Access Management",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Domain Services",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Cloud Resource Management",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "System Inspection",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J034",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Virtual Machine",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Storage Management",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J035",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "L1 Technical Support",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "System Inspection",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J036",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Compatibility Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Stress Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Performance Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Reliability Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J038",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Integration Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Compatibility Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Issue Tracking",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J039",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "SQL",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J001",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Machine Learning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Data Processing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Model Development",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Model Optimization",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Model Operations",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Requirements Analysis",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Feature Engineering",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J007",
+      "skill": "Data Cleaning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "SQL",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Python",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Git",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Test Automation",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Functional Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Stress Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Test Planning",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Test Case Design",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Issue Tracking",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Regression Testing",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J037",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Linux",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "VMware",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Windows Server",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Storage Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Cloud Resource Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Troubleshooting",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J040",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "SQL",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Python",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Linux",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Git",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "VMware",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Windows Server",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "AWS",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Machine Learning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Test Automation",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Data Processing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Model Development",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Model Optimization",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Model Operations",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Requirements Analysis",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Virtual Machine",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Storage Management",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Access Management",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Domain Services",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Cloud Resource Management",
+      "expected": true,
+      "found": true,
+      "result": "TP"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "L1 Technical Support",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Troubleshooting",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "System Inspection",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Functional Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Integration Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Compatibility Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Stress Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Performance Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Reliability Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Test Planning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Test Case Design",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Issue Tracking",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Regression Testing",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Feature Engineering",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    },
+    {
+      "version": "description",
+      "ref": "J041",
+      "skill": "Data Cleaning",
+      "expected": false,
+      "found": false,
+      "result": "TN"
+    }
+  ]
+}

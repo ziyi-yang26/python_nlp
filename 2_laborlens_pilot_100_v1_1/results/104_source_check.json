@@ -1,0 +1,355 @@
+{
+  "version": "104-pilot-1.1",
+  "counts": {
+    "snapshots": 22531,
+    "unique": 4413,
+    "valid": 4411
+  },
+  "frequencies": {
+    "optionEdu": {
+      "[5, 6]": 143,
+      "[2, 3, 4, 5]": 45,
+      "[4, 5]": 968,
+      "[3, 4]": 303,
+      "[3, 4, 5]": 581,
+      "[4, 5, 6]": 965,
+      "[3, 4, 5, 6]": 599,
+      "[5]": 80,
+      "[1, 2, 3, 4, 5, 6]": 195,
+      "[3]": 30,
+      "[2, 3, 4, 5, 6]": 94,
+      "[4]": 293,
+      "[2, 3, 4]": 73,
+      "[1, 2, 3, 4]": 13,
+      "[2, 3]": 11,
+      "[1, 2]": 1,
+      "[6]": 5,
+      "[1, 2, 3, 4, 5]": 5,
+      "[2, 4, 5]": 1,
+      "[1, 3, 4, 5, 6]": 1,
+      "[1, 2, 3]": 2,
+      "[3, 5]": 1,
+      "[2, 4, 5, 6]": 1,
+      "[1, 4, 5, 6]": 1
+    },
+    "period": {
+      "0": 1798,
+      "4": 720,
+      "2": 722,
+      "11": 39,
+      "6": 313,
+      "3": 695,
+      "9": 49,
+      "5": 39,
+      "8": 14,
+      "7": 22
+    },
+    "remoteWorkType": {
+      "0": 4194,
+      "1": 26,
+      "2": 191
+    },
+    "jobRo": {
+      "1": 4314,
+      "3": 5,
+      "2": 90,
+      "7": 2
+    }
+  },
+  "unresolved_edu": {
+    "[1, 2, 3, 4]": 13,
+    "[1, 2]": 1,
+    "[1, 2, 3, 4, 5]": 5,
+    "[1, 3, 4, 5, 6]": 1,
+    "[1, 2, 3]": 2,
+    "[1, 4, 5, 6]": 1
+  },
+  "remote_tags": [
+    {
+      "code": "0",
+      "tag": "無遠端標籤",
+      "n": 21403
+    },
+    {
+      "code": "1",
+      "tag": "遠端工作",
+      "n": 140
+    },
+    {
+      "code": "2",
+      "tag": "遠端工作",
+      "n": 988
+    }
+  ],
+  "role_titles": [
+    {
+      "jobRo": "1",
+      "n": 4314,
+      "full": 19,
+      "part": 7,
+      "intern": 14
+    },
+    {
+      "jobRo": "2",
+      "n": 90,
+      "full": 1,
+      "part": 30,
+      "intern": 37
+    },
+    {
+      "jobRo": "3",
+      "n": 5,
+      "full": 0,
+      "part": 0,
+      "intern": 0
+    },
+    {
+      "jobRo": "7",
+      "n": 2,
+      "full": 0,
+      "part": 0,
+      "intern": 0
+    }
+  ],
+  "checks": [
+    {
+      "slug": "96z8x",
+      "years": null,
+      "period_label": "經歷不拘",
+      "minimum": "學歷不拘",
+      "url": "https://www.104.com.tw/job/similar/97dx9?page=12",
+      "ref": null,
+      "title": "電腦工程師(八德店) <業績獎金最高35%>",
+      "company": "誌鴻電腦_誌鴻開發工程有限公司",
+      "location": "桃園市八德區",
+      "optionEdu": "[1, 2, 3, 4, 5, 6]",
+      "period": 0,
+      "match": true
+    },
+    {
+      "slug": "8wiak",
+      "years": null,
+      "period_label": "經歷不拘",
+      "minimum": "碩士",
+      "url": "https://www.104.com.tw/job/similar/5ym34?page=7",
+      "ref": "J028",
+      "title": "RD21994 雲端工程師(顯示器)",
+      "company": "華碩電腦股份有限公司",
+      "location": "台北市北投區",
+      "optionEdu": "[5, 6]",
+      "period": 0,
+      "match": true
+    },
+    {
+      "slug": "6v082",
+      "years": null,
+      "period_label": "經歷不拘",
+      "minimum": "博士",
+      "url": "https://www.104.com.tw/jobs/search/?area=6001014000&jobcat=2016001015",
+      "ref": null,
+      "title": "博士後研究員(電機、資訊、資管專長)",
+      "company": "國立成功大學_創新數位內容研究中心",
+      "location": "台南市北區",
+      "optionEdu": "[6]",
+      "period": 0,
+      "match": true
+    },
+    {
+      "slug": "848d9",
+      "years": 1,
+      "period_label": "1年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/company/1a2x6bleu7?jobsource=cs_similar",
+      "ref": "J011",
+      "title": "機器學習工程師【新竹】",
+      "company": "慧通智聯股份有限公司",
+      "location": "新竹市",
+      "optionEdu": "[4, 5, 6]",
+      "period": 2,
+      "match": true
+    },
+    {
+      "slug": "8wym7",
+      "years": 2,
+      "period_label": "2年以上",
+      "minimum": "專科",
+      "url": "https://www.104.com.tw/job/similar/97kmj",
+      "ref": "J041",
+      "title": "系統維運暨網路工程師-台中",
+      "company": "中華國際投資顧問股份有限公司",
+      "location": "台中市西屯區",
+      "optionEdu": "[3, 4]",
+      "period": 3,
+      "match": true
+    },
+    {
+      "slug": "8w8xb",
+      "years": 2,
+      "period_label": "2年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/company/1a2x6bkowf?jobsource=career",
+      "ref": "J045",
+      "title": "IT/SRE 工程師(工作地：花蓮)",
+      "company": "覺揚股份有限公司",
+      "location": "花蓮縣花蓮市",
+      "optionEdu": "[4, 5, 6]",
+      "period": 3,
+      "match": true
+    },
+    {
+      "slug": "98e0d",
+      "years": 3,
+      "period_label": "3年以上",
+      "minimum": "高中",
+      "url": "https://www.104.com.tw/company/d80h020?jobsource=cust_same_B",
+      "ref": "J032",
+      "title": "DBA (小巨蛋)",
+      "company": "康翔科技股份有限公司",
+      "location": "台北市松山區",
+      "optionEdu": "[2, 3, 4]",
+      "period": 4,
+      "match": true
+    },
+    {
+      "slug": "97h2c",
+      "years": 3,
+      "period_label": "3年以上",
+      "minimum": "高中",
+      "url": "https://www.104.com.tw/job/similar/8qjbp",
+      "ref": "J044",
+      "title": "SRE 雲端平台工程師",
+      "company": "達暉資訊有限公司",
+      "location": "台北市大安區",
+      "optionEdu": "[2, 3, 4, 5, 6]",
+      "period": 4,
+      "match": true
+    },
+    {
+      "slug": "87gu3",
+      "years": 3,
+      "period_label": "3年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/jobs/search/?indcat=1004000000&jobcat=2004003003&jobsource=salary_jobind&order=2&page=1&ro=0",
+      "ref": "J031",
+      "title": "資訊處-DBA資料庫管理人員  IT Department – DBA",
+      "company": "永豐商業銀行股份有限公司",
+      "location": "台北市松山區",
+      "optionEdu": "[4]",
+      "period": 4,
+      "match": true
+    },
+    {
+      "slug": "93aed",
+      "years": 4,
+      "period_label": "4年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/job/similar/7y0ol?page=17",
+      "ref": null,
+      "title": "【2026增員】系統開發管理師",
+      "company": "台灣三住股份有限公司",
+      "location": "台北市中山區",
+      "optionEdu": "[4, 5, 6]",
+      "period": 5,
+      "match": true
+    },
+    {
+      "slug": "8pxmp",
+      "years": 5,
+      "period_label": "5年以上",
+      "minimum": "專科",
+      "url": "https://www.104.com.tw/jobs/search/?area=6001005000&jobcat=2007002002",
+      "ref": "J004",
+      "title": "系統分析師 數據工程師",
+      "company": "智遊旅程股份有限公司",
+      "location": "桃園市中壢區",
+      "optionEdu": "[3, 4, 5, 6]",
+      "period": 6,
+      "match": true
+    },
+    {
+      "slug": "95125",
+      "years": 6,
+      "period_label": "6年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/job/similar/917tp?page=1",
+      "ref": null,
+      "title": "前端開發Team Leader",
+      "company": "(總公司)南山人壽保險股份有限公司",
+      "location": "台北市信義區",
+      "optionEdu": "[4, 5]",
+      "period": 7,
+      "match": true
+    },
+    {
+      "slug": "8utz9",
+      "years": 6,
+      "period_label": "6年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/company/27rd7o0?page=1",
+      "ref": null,
+      "title": "AI Agent Presale-新北產業園區",
+      "company": "宏羚股份有限公司",
+      "location": "新北市五股區",
+      "optionEdu": "[4]",
+      "period": 7,
+      "match": true
+    },
+    {
+      "slug": "92pf4",
+      "years": 7,
+      "period_label": "7年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/job/similar/7ayj2?page=15",
+      "ref": "J016",
+      "title": "資深後端工程師 ( C# / .NET )",
+      "company": "鉅亨買基金_鉅亨證券投資顧問股份有限公司",
+      "location": "台北市信義區",
+      "optionEdu": "[4, 5]",
+      "period": 8,
+      "match": true
+    },
+    {
+      "slug": "7xm8u",
+      "years": 8,
+      "period_label": "8年以上",
+      "minimum": "博士",
+      "url": "https://www.104.com.tw/company/1a2x6bmfys?page=1",
+      "ref": null,
+      "title": "研發類-AI Algorithm Principal Engineer 人工智能演算法主任工程師(新店)",
+      "company": "中光電創境股份有限公司",
+      "location": "新北市新店區",
+      "optionEdu": "[6]",
+      "period": 9,
+      "match": true
+    },
+    {
+      "slug": "94fud",
+      "years": 10,
+      "period_label": "10年以上",
+      "minimum": "大學",
+      "url": "https://www.104.com.tw/job/similar/8is1b?jobsource=analysis_jobsame_b",
+      "ref": null,
+      "title": "Openshift 平台架構師",
+      "company": "台灣勤達睿股份有限公司",
+      "location": "台北市信義區",
+      "optionEdu": "[4, 5, 6]",
+      "period": 11,
+      "match": true
+    },
+    {
+      "slug": "8zswk",
+      "years": 10,
+      "period_label": "10年以上",
+      "minimum": "專科",
+      "url": "https://www.104.com.tw/job/similar/84i39?page=13",
+      "ref": null,
+      "title": "【內湖研三】韌體開發工程師",
+      "company": "宣德科技股份有限公司",
+      "location": "台北市內湖區",
+      "optionEdu": "[3, 4, 5]",
+      "period": 11,
+      "match": true
+    }
+  ],
+  "period_not_checked": []
+}

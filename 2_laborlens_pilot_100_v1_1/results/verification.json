@@ -1,0 +1,74 @@
+{
+  "years_status": {
+    "NO_REQUIREMENT": 14,
+    "MINIMUM": 61,
+    "UNKNOWN": 14
+  },
+  "case_matches": 17,
+  "jobs": 100,
+  "in_scope": 89,
+  "evidence_offsets": 865,
+  "skill_sentences": 571,
+  "grouped_predictions": 249,
+  "audit_matrices": {
+    "mode": {
+      "labels": [
+        "REMOTE",
+        "HYBRID",
+        "ON_SITE",
+        "UNKNOWN"
+      ],
+      "counts": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "degree": {
+      "labels": [
+        "BACHELOR",
+        "NO_REQUIREMENT",
+        "UNKNOWN"
+      ],
+      "counts": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "excel_checked": true
+}

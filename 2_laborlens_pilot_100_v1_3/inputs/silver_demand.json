@@ -1,0 +1,902 @@
+[
+  {
+    "job_uid": "104:15178126",
+    "skill": "SQL",
+    "evidence": "-依照業務端的數據需求，整理相關資料，並用 SQL 撈取數據。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14738786",
+    "skill": "A/B Testing",
+    "evidence": "進一步根據洞察設計實驗（如 A/B Testing），透過數據分析驗證假設，並將過程與結果紀錄於雲端營運知識庫，提出具體改善方案。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14738786",
+    "skill": "GA4",
+    "evidence": "運用 GA4、Google Search Console、Clarity 等工具觀測用戶行為，完善並維護現有 Tableau 數據儀表板，制定關鍵指標，協助團隊即時掌握商城營運狀態（如流量、點擊、訂單轉換、購物車等）。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14646913",
+    "skill": "Python",
+    "evidence": "後端會使用.NET Core、C#、Python、C++、IIS等。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14646913",
+    "skill": "API",
+    "evidence": "各式AI大語言模型訓練、API串接與應用。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14606281",
+    "skill": "SQL",
+    "evidence": "3. 使用 Spark（PySpark / Spark SQL）處理大量資料，並持續進行效能調校與成本優化",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14606281",
+    "skill": "ELT",
+    "evidence": "1. 設計、開發與維運批次及串流資料管線（ETL/ELT），整合 App、交易、會員、行銷活動等多元資料來源",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14488503",
+    "skill": "LLM",
+    "evidence": "我們不尋求傳統死背語法的程式碼工匠，我們要尋找「具備紮實後端架構思維，且善用 AI 輔助工具（如 Claude code, Cursor, GitHub Copilot, LLM 等）來自我賦能、加速開發與優化系統」的現代化高效全端人才。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:14488503",
+    "skill": "Python",
+    "evidence": "後端底層經驗：精通任一後端主流語言（如 Node.js, Python, Go, Java, C# 等），具備良好的 OOP 或函數式編程思維。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15126351",
+    "skill": "Machine Learning",
+    "evidence": "2. 會員標籤、會員分群與數據模型開發: 獨立完成機器學習模型(（回歸、分類、聚類等）的設計、訓練與開發任務，用於業務、行銷、商品等部門利用數據，提升業務策略與成效",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14928598",
+    "skill": "Generative AI",
+    "evidence": "我們正在尋找一位在傳統機器學習和生成式人工智慧方面擁有深厚專業知識的高級資料科學家，以推動流程工業（包括能源、化學、製造和工業自動化）的數位轉型。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:10675309",
+    "skill": "TensorFlow",
+    "evidence": "4.對市面上的深度學習平台(Tensorflow, MXNet or Caffe)熟悉",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:10675309",
+    "skill": "Deep Learning",
+    "evidence": "2.熟悉統計、數值分析、機器學習、深度學習之概念。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:10488667",
+    "skill": "Deep Learning",
+    "evidence": "- 資料維護：負責收集、整理和維護相關的影像和數據，以支持深度學習模型的訓練。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:13634397",
+    "skill": "Machine Learning",
+    "evidence": "人工智慧、機器學習工程師，工作內容包含：",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:13634397",
+    "skill": "Deep Learning",
+    "evidence": "3. 深度學習模型建模與佈署",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14977941",
+    "skill": "SAP",
+    "evidence": "2.協助將AI模型與現有業務系統 (如 SAP, CRM, Salesforce, PowerBI, APS, PI system,… ) 進行整合。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15242800",
+    "skill": "Git",
+    "evidence": "．熟練 Git 版控並具備團隊協作能力。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15242800",
+    "skill": "SQL",
+    "evidence": "．熟悉 MS SQL Server，具備複雜 SQL、Stored Procedure、Index 與查詢效能調校經驗。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15099064",
+    "skill": "Node.js",
+    "evidence": "•熟悉 Node.js",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15099064",
+    "skill": "REST API",
+    "evidence": "•能設計並開發 RESTful API、gRPC Server/Client",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15508286",
+    "skill": "Spring Boot",
+    "evidence": "Java 派：Java、Spring Boot。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15508286",
+    "skill": "Git",
+    "evidence": "・透過 Git 與團隊協作、討論需求及技術方案。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15340697",
+    "skill": "API",
+    "evidence": "1. 負責 DCIM 系統前端（Web / App）之架構設計與功能開發，並與後端協作進行 API 串接。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:11240715",
+    "skill": "JavaScript",
+    "evidence": "1. 熟悉 Node.js, jQuery, JavaScript (ES6+)、HTML5、CSS3，具備前端開發經驗。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:11240715",
+    "skill": "API",
+    "evidence": "4. 與 UI/UX 設計師、後端工程師 密切合作，落實設計稿與 API 串接。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15508178",
+    "skill": "Git",
+    "evidence": "・透過 Git、線上討論與團隊協作，把專案一步步做好。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15508178",
+    "skill": "API",
+    "evidence": "・與後端夥伴一起串接 API，處理資料、表單及操作流程。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15127791",
+    "skill": "C#",
+    "evidence": "1. 熟悉 C# 語言與 .NET Framework 4.8 開發，並具備使用 ASP.NET MVC 5 或 Web API 2 的實務經驗",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15127791",
+    "skill": "HTML",
+    "evidence": "3. 前端開發能力：具備 HTML5、CSS3、JavaScript 基本功，能處理 MVC 架構下的前端整合",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15317880",
+    "skill": "Kubernetes",
+    "evidence": "6. 使用 Docker、Kubernetes 與 GCP 進行服務部署、監控及問題排查。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15317880",
+    "skill": "PostgreSQL",
+    "evidence": "5. 進行 MySQL、PostgreSQL、Redis 等資料庫與快取系統的設計及效能優化。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15377834",
+    "skill": "REST API",
+    "evidence": "以 Spring Boot 撰寫與維護 REST API，包含資料驗證、權限過濾與錯誤處理。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15377834",
+    "skill": "MQTT",
+    "evidence": "維護與設備之間的 MQTT 二進位通訊指令，例如亮度控制、排程下發、時間校正。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15453089",
+    "skill": "CI/CD",
+    "evidence": "・建置並運行 CI / CD pipelines。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15364996",
+    "skill": "Azure",
+    "evidence": "1. 負責 Azure 雲端平台建置、營運與優化。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15364996",
+    "skill": "DevOps",
+    "evidence": "DevOps Engineer",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:13972916",
+    "skill": "CI/CD",
+    "evidence": "• 熟悉監控工具（Zabbix、Prometheus/Grafana）或 CI/CD 工具（GitLab CI、Jenkins）之維運經驗。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:13972916",
+    "skill": "IaC",
+    "evidence": "• 熟悉容器化技術（Docker、K3s / Kubernetes）、GitOps（ArgoCD）與 IaC（Terraform、Ansible / AWX）。",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:14953628",
+    "skill": "Microservices",
+    "evidence": "1. 開發Azure雲端應用及後端 BFF / Micro Service 服務",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14953628",
+    "skill": "Firewall",
+    "evidence": "2. 規劃雲端網路、防火牆、虛擬機、資料庫等，建置安全穩定的架構",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14974027",
+    "skill": "AWS",
+    "evidence": "✓ 熟悉至少一項主流雲端平台（AWS / Azure / GCP / OCI）",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:14974027",
+    "skill": "CI/CD",
+    "evidence": "#有 DevOps 或 CI/CD 經驗",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:14437304",
+    "skill": "CI/CD",
+    "evidence": "協助開發團隊建立CI/CD流程，確保版本更新之穩定與順暢。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14437304",
+    "skill": "Bash",
+    "evidence": "至少一種程式開發能力(Bash Shell Script、Python等)",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:13785339",
+    "skill": "Oracle DB",
+    "evidence": "熟相關資料庫工具:Oracle、MS SQL、MySQL、Monogo DB…等",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:13785339",
+    "skill": "SQL",
+    "evidence": "熟SQL語法及有管理資料庫經驗",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15507949",
+    "skill": "PL/SQL",
+    "evidence": "◆ 熟PL/SQL",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15507949",
+    "skill": "Oracle DB",
+    "evidence": "◆資料庫熟Oracle",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:13288066",
+    "skill": "MongoDB",
+    "evidence": "1.MongoDB資料庫經驗1年以上。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15177746",
+    "skill": "Python",
+    "evidence": "1. 有任何程式語言基礎（Python、JavaScript、Go 擇一），能撰寫簡單腳本。",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:15177746",
+    "skill": "API",
+    "evidence": "3. 在資深 QA 指導下，學習撰寫 API 自動化測試腳本。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:12204735",
+    "skill": "Cisco",
+    "evidence": "1. 維運 Cisco網路設備",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14974783",
+    "skill": "DNS",
+    "evidence": "Windows Server (AD、DNS、Mail Server) 架設與維護",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14974783",
+    "skill": "IaC",
+    "evidence": "支援自動化(DevOps / IaC)工具導入與流程優化",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:9008378",
+    "skill": "Cisco",
+    "evidence": "- Cisco/Aruba網路及資安設備之安裝與維護",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:15419086",
+    "skill": "IaC",
+    "evidence": "•具備 熟悉基礎設施即程式(IaC)，如 Terraform、Pulumi 或 CloudFormation。",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:15419086",
+    "skill": "Elasticsearch",
+    "evidence": "•具備 資料基礎設施管理經驗，如 Kafka、Elasticsearch、ClickHouse。",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:15465252",
+    "skill": "Python",
+    "evidence": "．Python： 精通 Python，能用於平台自動化與腳本撰寫",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:15465252",
+    "skill": "GCP",
+    "evidence": "．雲端開發： 深入專精 GCP，包含與地端數據中心對接的混合雲架構。",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:14941487",
+    "skill": "Kubernetes",
+    "evidence": "1. 需具備虛擬化服務操作與建置經驗，能管理K8s系統尤佳",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "104:14941487",
+    "skill": "IaC",
+    "evidence": "3. 具IaC能力",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "104:14280639",
+    "skill": "Linux",
+    "evidence": "1.基礎架構：負責中大型主機 (Linux / Windows Base) 與儲存設備的整體架構規劃、部署建置與日常維運管理。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "104:14280639",
+    "skill": "VMware",
+    "evidence": "2.虛擬化平台：負責 VMware 虛擬化平台的規劃、建置、效能調校及維運管理。",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mozilla:8324482",
+    "skill": "SQL",
+    "evidence": "Technical: Advanced SQL (BigQuery/Redash), proficiency in data visualization using AI tooling, and experience with statistical analysis (e.g., Pearson’s correlation, multivariate analysis).",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mozilla:8324482",
+    "skill": "C++",
+    "evidence": "Knowledge of Rust/C++ is a strong plus.",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:n26:8203962",
+    "skill": "Python",
+    "evidence": "Highly experienced with SQL and Python/R for analytics",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:n26:8203962",
+    "skill": "Tableau",
+    "evidence": "Experience working with one or more common data visualisation tools (Tableau, Metabase, Looker, Superset, etc)",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:wargamingen:8416940",
+    "skill": "SQL",
+    "evidence": "Hands-on experience with data analysis and automation (SQL + Python, BI tools, workflow automation)",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:wargamingen:8416940",
+    "skill": "Apache Airflow",
+    "evidence": "Experience with warehouses (BigQuery/Snowflake), dbt, Airflow, or similar",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:ashby:everfield:7dbbaaf8-c1da-4d25-a4f9-933914d61e3a",
+    "skill": "Python",
+    "evidence": "For most solutions, the team uses Python and SQL.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:everfield:7dbbaaf8-c1da-4d25-a4f9-933914d61e3a",
+    "skill": "Pandas",
+    "evidence": "Expert in PySpark and Pandas for data processing.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:oura:4547314009",
+    "skill": "Snowflake",
+    "evidence": "Experience with modern data platforms and tools such as Databricks, Spark, dbt, Snowflake, Iceberg/Delta, and Fivetran or similar ingestion tools",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:oura:4547314009",
+    "skill": "Terraform",
+    "evidence": "We use Pulumi, but Terraform experience is also welcome.",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:ignitedigital:5325236008",
+    "skill": "Data Warehouse",
+    "evidence": "Familiarity with Databricks, Palantir, Snowflake, and data warehousing technologies.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:ignitedigital:5325236008",
+    "skill": "ETL",
+    "evidence": "Experience with cloud-based ETL services (e.g.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:clearstreet:8223266",
+    "skill": "Rust",
+    "evidence": "Experience with Rust and performance-sensitive services",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:clearstreet:8223266",
+    "skill": "TypeScript",
+    "evidence": "Tech Stack: Rust, TypeScript, Postgres, React (Web), React Native (Mobile), observability/telemetry tooling, LLM APIs + model serving, eval/training pipelines",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:conveo:14c0a90f-09a1-420d-b9b6-226747e1ef9b",
+    "skill": "LLM",
+    "evidence": "An LLM can't do that reliably on its own.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:conveo:14c0a90f-09a1-420d-b9b6-226747e1ef9b",
+    "skill": "Python",
+    "evidence": "Hands-on data science experience in Python, statistics and modelling.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:cloudbeds:4764660005",
+    "skill": "Python",
+    "evidence": "Software engineering and systems design fundamentals: clean, tested code in Python (we also use C#), Kubernetes, and designing reliable, scalable product systems end to end, from data and models to the APIs customers use.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:cloudbeds:4764660005",
+    "skill": "CI/CD",
+    "evidence": "Engineering skills: You're comfortable doing software engineering across the whole codebase, writing and maintaining production-grade code that follows best practices: tests, code reviews, CI/CD and data quality monitoring, on AWS.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:haystacknews:8df96064-7ce4-4f15-bc88-2f01820a9724",
+    "skill": "API",
+    "evidence": "Build and manage APIs",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:haystacknews:8df96064-7ce4-4f15-bc88-2f01820a9724",
+    "skill": "AWS",
+    "evidence": "Knowledge of AWS and Python",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:prior-labs:93ef6100-091d-46f5-8f73-3843fe993ede",
+    "skill": "Docker",
+    "evidence": "Significant experience with containerization and orchestration technologies (Docker, Kubernetes).",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:prior-labs:93ef6100-091d-46f5-8f73-3843fe993ede",
+    "skill": "IaC",
+    "evidence": "Strong, hands-on experience with Infrastructure as Code (IaC) using tools like Terraform.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:573e12fc-c277-494d-8aee-99bac7984255",
+    "skill": "Azure",
+    "evidence": "Experience debugging and resolving issues within cloud environments (such as AWS or Azure) and Kubernetes clusters.",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:573e12fc-c277-494d-8aee-99bac7984255",
+    "skill": "Machine Learning",
+    "evidence": "Degree in Computer Science, Data Science, or a related field with a focus on AI and Machine Learning, or equivalent practical experience.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:unlearn:8f194bba-0d69-4740-8360-bc6c025639a5",
+    "skill": "AWS",
+    "evidence": "Experience with AWS cloud computing services.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:unlearn:8f194bba-0d69-4740-8360-bc6c025639a5",
+    "skill": "Machine Learning",
+    "evidence": "Prior experience working with healthcare or clinical machine learning applications.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:cognition:8e4c141b-ca44-459d-a842-474f6e090da1",
+    "skill": "LLM",
+    "evidence": "Have deployed or integrated LLM or agent-based systems in production settings",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:cognition:8e4c141b-ca44-459d-a842-474f6e090da1",
+    "skill": "Excel",
+    "evidence": "You might excel if you…",
+    "label": "EXCLUDED"
+  },
+  {
+    "job_uid": "HF:lever:coupa:ce5daa27-c5a2-44ca-ac1d-94b6d2e975bd",
+    "skill": "LLM",
+    "evidence": "RFPs, specs, quotes and contracts carry the actual requirements - and our T-LLM foundations already give us a head start there.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:hebbia-ai:1c18a253-3c4d-4e5a-952d-cd35ba690ea7",
+    "skill": "AWS",
+    "evidence": "Extensive experience with cloud platforms (e.g., AWS)",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:hebbia-ai:1c18a253-3c4d-4e5a-952d-cd35ba690ea7",
+    "skill": "Apache Kafka",
+    "evidence": "Working experience with one or more of the following: Kafka, ElasticSearch, PostgreSQL, and/or Redis",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:lever:doxel:1cd32e4c-9c21-4c86-ab89-d0fb23676b7e",
+    "skill": "Datadog",
+    "evidence": "But unlike software (with observability platforms such as AppDynamics and Datadog), construction teams lack automated feedback loops to help projects stay on schedule and on budget.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:lever:doxel:1cd32e4c-9c21-4c86-ab89-d0fb23676b7e",
+    "skill": "Computer Vision",
+    "evidence": "Doxel AI exists to bring computer vision to construction, so the industry can deliver what society needs to thrive.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:greenhouse:placerlabs:8220702003",
+    "skill": "SQL",
+    "evidence": "Strong command of SQL and NoSQL data stores, data modeling, and performance tuning at scale.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:placerlabs:8220702003",
+    "skill": "Delta Lake",
+    "evidence": "Lakehouse and modern data stack experience: Databricks, Delta Lake or Iceberg, and orchestration tools such as Airflow.",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:sumologic:8415608",
+    "skill": "Python",
+    "evidence": "Preferred experience building CRUD applications end-to-end, including backend development in Python and/or Java and working with AWS services",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:sumologic:8415608",
+    "skill": "Jenkins",
+    "evidence": "Bonus if you have experience with MUI and/or CICD tooling (Jenkins, GHA, etc.)",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:via:8627735002",
+    "skill": "React",
+    "evidence": "You have strong, hands-on experience with FE technologies - React and a deep understanding of JavaScript/TypeScript fundamentals.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:d3:4915213008",
+    "skill": "Tailwind CSS",
+    "evidence": "Experience with CSS frameworks (e.g., Tailwind CSS, Bootstrap).",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:d3:4915213008",
+    "skill": "JavaScript",
+    "evidence": "Familiarity with modern JavaScript frameworks (React preferred).",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:seatgeek:8357322",
+    "skill": "Kubernetes",
+    "evidence": "Infrastructure / Tools: AWS, K8s, Fastly, Datadog, Mixpanel, Eppo",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:greenhouse:seatgeek:8357322",
+    "skill": "Generative AI",
+    "evidence": "Contribute to increasing the maturity of our front end tech strategy and stack with a focus on generative AI",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:matter-intelligence:b122cacf-2906-4973-aff0-811b08da0463",
+    "skill": "TypeScript",
+    "evidence": "Strong frontend development skills with JavaScript or TypeScript, React, and modern web application patterns.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:matter-intelligence:b122cacf-2906-4973-aff0-811b08da0463",
+    "skill": "AWS",
+    "evidence": "Experience deploying and operating cloud services in AWS, including containerized or serverless workloads, queues, and relational databases such as Postgres.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:lever:jitxinc:58b4ceee-01c2-4397-80d7-48560d763d73",
+    "skill": "TypeScript",
+    "evidence": "- Extensive full stack experience with TypeScript/React and Python, with a track record of architectural decisions at scale",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:lever:jitxinc:58b4ceee-01c2-4397-80d7-48560d763d73",
+    "skill": "MongoDB",
+    "evidence": "- MongoDB and PostgreSQL experience, or other databases",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:quantifind:7975362",
+    "skill": "Docker",
+    "evidence": "Experience with Docker and Kubernetes for application development and deployment.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:quantifind:7975362",
+    "skill": "Linux",
+    "evidence": "Experienced in Linux administration with a preference for Ubuntu package management",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mastercontrol:4740911005",
+    "skill": "CI/CD",
+    "evidence": "• Proven experience building and maintaining CI/CD pipelines with GitHub Actions and Jenkins.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mastercontrol:4740911005",
+    "skill": "Terraform",
+    "evidence": "• Proficiency with Infrastructure as Code tools, including Terraform and AWS CDK.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:enclave:0989fe8b-e62b-4521-9ea7-1f430f521905",
+    "skill": "CI/CD",
+    "evidence": "Own cloud infrastructure, CI/CD, and the path from commit to production",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:enclave:0989fe8b-e62b-4521-9ea7-1f430f521905",
+    "skill": "SRE",
+    "evidence": "Senior DevOps, SRE, or platform engineering experience at a high-growth product company",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:rampanttechnologies:5445669008",
+    "skill": "DNS",
+    "evidence": "Solid understanding of networking fundamentals, including DNS, load balancing, VPNs, firewalls, and TCP/IP",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:rampanttechnologies:5445669008",
+    "skill": "AWS",
+    "evidence": "Experience with at least one major cloud provider (AWS, Azure, or GCP), including core compute, networking, and storage services",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:gem:firestorm:am9icG9zdDpnnXQwIV5yObTKeUYzuTRg",
+    "skill": "IaC",
+    "evidence": "Own infrastructure as code — Build and evolve Terraform, Helm, and GitOps workflows.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:gem:firestorm:am9icG9zdDpnnXQwIV5yObTKeUYzuTRg",
+    "skill": "AWS",
+    "evidence": "Experience with AWS and AWS GovCloud",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:lever:netlight:d198e2cf-c988-4c66-9a97-fa94f25d770f",
+    "skill": "DevOps",
+    "evidence": "Our projects encompass a wide technical spectrum, including Backend Development, Data Engineering, Cloud Solutions, Architecture, AI Engineering, Security, DevOps, and more.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:lever:questanalytics:8dcd89f7-4408-42ef-94d2-f31f66003b16",
+    "skill": "Databricks",
+    "evidence": "As a Cloud Database Administrator on our DevOps team, you will own the performance, security, and reliability of the cloud data platforms behind our analytics and business-critical applications, with a primary focus on Databricks, Snowflake, and SQL Server.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mks2technologies:6298237004",
+    "skill": "SQL",
+    "evidence": "The ideal candidate will have hands-on experience with Snowflake administration, SQL performance tuning, database security, and cloud data governance within regulated environments.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mks2technologies:6298237004",
+    "skill": "Snowflake",
+    "evidence": "MKS2 Technologies is seeking an experienced Database Administrator (Snowflake) to support a federal data environment.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:lever:inpay-2:a80c5d7c-ce59-435a-ab47-737ec8cd40bb",
+    "skill": "Unix",
+    "evidence": "Unix/Linux at an expert level: you live in the shell.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:lever:inpay-2:a80c5d7c-ce59-435a-ab47-737ec8cd40bb",
+    "skill": "Snowflake",
+    "evidence": "Extensive knowledge of Snowflake, Databricks, BigQuery, or similar platforms.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:elastic:8395756",
+    "skill": "Windows",
+    "evidence": "Working knowledge of fleet management platforms (e.g., Jamf Pro for macOS, Microsoft Intune for Windows) and modern Zero Trust network access (ZTNA/SASE) architectures.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:elastic:8395756",
+    "skill": "Okta",
+    "evidence": "Experience managing an Okta and Gsuite environment",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:lambda:431ae818-7bde-48d6-97d4-ccd9c98ba35a",
+    "skill": "Machine Learning",
+    "evidence": "We have research papers accepted at top machine learning and graphics conferences, including NeurIPS, ICCV, SIGGRAPH, and TOG",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:lambda:431ae818-7bde-48d6-97d4-ccd9c98ba35a",
+    "skill": "API",
+    "evidence": "Proficiency in Python, Bash, or Go, with a track record of automating evidence collection, access reviews, or control monitoring through APIs.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:preply:05b1e94b-6dd4-4e79-901d-8e5601bda56f",
+    "skill": "LLM",
+    "evidence": "Experience delivering AI-assisted self-service or support workflows, including LLM APIs and MCP integrations.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:preply:05b1e94b-6dd4-4e79-901d-8e5601bda56f",
+    "skill": "OAuth",
+    "evidence": "Solid networking and security fundamentals: TCP/IP, DNS, SSL/TLS, certificates, PKI, encryption, hashing, and OAuth 2.0.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:gem:key-to-web3:am9icG9zdDoU-gV6gsy6wUosCz5zACno",
+    "skill": "Cypress",
+    "evidence": "Strong knowledge of automated testing frameworks (Selenium, Cypress, Playwright, WebdriverIO).",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:gem:key-to-web3:am9icG9zdDoU-gV6gsy6wUosCz5zACno",
+    "skill": "API",
+    "evidence": "Proficiency in manual testing, including UI, API, and end-to-end testing.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:arcanaanalytics:4021514009",
+    "skill": "CSS",
+    "evidence": "Good understanding of web technologies (HTML, CSS, JavaScript) and APIs.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:arcanaanalytics:4021514009",
+    "skill": "Jira",
+    "evidence": "Familiarity with bug-tracking tools such as Linear or JIRA.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:crossriverbank:8009789003",
+    "skill": "TypeScript",
+    "evidence": "Strong software engineering and programming skills with TypeScript.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:crossriverbank:8009789003",
+    "skill": "AWS",
+    "evidence": "Hands-on experience with AWS, containerized applications, and cloud-based application architectures.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mongodb:8173399",
+    "skill": "GCP",
+    "evidence": "Experience with cloud infrastructure (AWS, GCP, or Azure) and hybrid network architectures",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:mongodb:8173399",
+    "skill": "Aruba",
+    "evidence": "Hands-on experience with network dashboards and platforms such as Cisco Meraki and HPE Aruba",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:c3el:4925248007",
+    "skill": "OSPF",
+    "evidence": "Experience with network services (BGP, OSPF, DHCP, DNS, TCP/IP, WAN, VPN, VLAN, VRF, etc.)",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:c3el:4925248007",
+    "skill": "Cisco",
+    "evidence": "Configure and maintain DISA’s out-of-band management network consisting of Cisco and Juniper devices using baseline configurations customized for each site.",
+    "label": "MENTIONED"
+  },
+  {
+    "job_uid": "HF:ashby:netgear:7e8b5d1e-cc83-4014-9e65-f9e80e934e06",
+    "skill": "Python",
+    "evidence": "· Network automation or infrastructure as code, using tools such as Python or Ansible.",
+    "label": "PREFERRED"
+  },
+  {
+    "job_uid": "HF:ashby:netgear:7e8b5d1e-cc83-4014-9e65-f9e80e934e06",
+    "skill": "Microsoft 365",
+    "evidence": "· Working knowledge of end-user technology, such as Windows, macOS and Microsoft 365.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:tabs:67bdf965-fb8b-4cbd-b852-50e453dfe10d",
+    "skill": "GitHub Actions",
+    "evidence": "Experience building or improving CI/CD pipelines, such as GitHub Actions.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:ashby:tabs:67bdf965-fb8b-4cbd-b852-50e453dfe10d",
+    "skill": "Rust",
+    "evidence": "Proficiency in a language such as TypeScript, Python, or Rust, with experience building tools, scripts, or services.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:drweng:7921972",
+    "skill": "Linux",
+    "evidence": "Demonstrated knowledge of network communications including comprehensive understanding of the Linux TCP-IP stack, use of multicast networking, and network protocol interactions.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:drweng:7921972",
+    "skill": "Ruby",
+    "evidence": "Hands on development experience in scripting languages like Bash, Python, or Ruby",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:elastic:8232131",
+    "skill": "SRE",
+    "evidence": "3+ years in SRE, platform engineering or infrastructure engineering, including real-time operating what you built.",
+    "label": "REQUIRED"
+  },
+  {
+    "job_uid": "HF:greenhouse:elastic:8232131",
+    "skill": "Terraform",
+    "evidence": "Experience with Terraform at multi-workspace scale.",
+    "label": "REQUIRED"
+  }
+]

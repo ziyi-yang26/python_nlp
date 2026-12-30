@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "work_mode": {
+      "enum": [
+        "REMOTE",
+        "ON_SITE",
+        "HYBRID",
+        "UNKNOWN"
+      ],
+      "title": "Work Mode",
+      "type": "string"
+    },
+    "mode_evidence": {
+      "title": "Mode Evidence",
+      "type": "string"
+    },
+    "employment_type": {
+      "enum": [
+        "FULL_TIME",
+        "PART_TIME",
+        "CONTRACT",
+        "INTERNSHIP",
+        "UNKNOWN"
+      ],
+      "title": "Employment Type",
+      "type": "string"
+    }
+  },
+  "required": [
+    "work_mode",
+    "mode_evidence",
+    "employment_type"
+  ],
+  "title": "Work",
+  "type": "object"
+}

@@ -1,0 +1,2130 @@
+{
+  "scores": {
+    "degree": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "mode": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "years": {
+      "exact": 1.0,
+      "n_numeric": 9,
+      "mae": 0.0
+    },
+    "hard": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "micro_f1": 1.0
+    },
+    "soft": {
+      "precision": 0.8823529411764706,
+      "recall": 0.8333333333333334,
+      "micro_f1": 0.8571428571428571,
+      "macro_f1": 0.44822236586942465
+    }
+  },
+  "details": [
+    {
+      "ref": "J001",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J001",
+      "task": "years",
+      "label": "years",
+      "truth": null,
+      "pred": null
+    },
+    {
+      "ref": "J001",
+      "task": "mode",
+      "label": "mode",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Communication",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J001",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J002",
+      "task": "years",
+      "label": "years",
+      "truth": 2,
+      "pred": 2
+    },
+    {
+      "ref": "J002",
+      "task": "mode",
+      "label": "mode",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "SQL",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Communication",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J002",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J007",
+      "task": "years",
+      "label": "years",
+      "truth": 5,
+      "pred": 5
+    },
+    {
+      "ref": "J007",
+      "task": "mode",
+      "label": "mode",
+      "truth": "ON_SITE",
+      "pred": "ON_SITE"
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "SQL",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J007",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J016",
+      "task": "years",
+      "label": "years",
+      "truth": 7,
+      "pred": 7
+    },
+    {
+      "ref": "J016",
+      "task": "mode",
+      "label": "mode",
+      "truth": "HYBRID",
+      "pred": "HYBRID"
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J016",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "degree",
+      "label": "degree",
+      "truth": "NO_REQUIREMENT",
+      "pred": "NO_REQUIREMENT"
+    },
+    {
+      "ref": "J018",
+      "task": "years",
+      "label": "years",
+      "truth": null,
+      "pred": null
+    },
+    {
+      "ref": "J018",
+      "task": "mode",
+      "label": "mode",
+      "truth": "REMOTE",
+      "pred": "REMOTE"
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "SQL",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "Python",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "Azure",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J018",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J037",
+      "task": "years",
+      "label": "years",
+      "truth": 3,
+      "pred": 3
+    },
+    {
+      "ref": "J037",
+      "task": "mode",
+      "label": "mode",
+      "truth": "HYBRID",
+      "pred": "HYBRID"
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "Python",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": true
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J037",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "degree",
+      "label": "degree",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J051",
+      "task": "years",
+      "label": "years",
+      "truth": null,
+      "pred": null
+    },
+    {
+      "ref": "J051",
+      "task": "mode",
+      "label": "mode",
+      "truth": "REMOTE",
+      "pred": "REMOTE"
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": false,
+      "pred": true
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J051",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "degree",
+      "label": "degree",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J052",
+      "task": "years",
+      "label": "years",
+      "truth": 3,
+      "pred": 3
+    },
+    {
+      "ref": "J052",
+      "task": "mode",
+      "label": "mode",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "Python",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": true
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J052",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "degree",
+      "label": "degree",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J062",
+      "task": "years",
+      "label": "years",
+      "truth": 6,
+      "pred": 6
+    },
+    {
+      "ref": "J062",
+      "task": "mode",
+      "label": "mode",
+      "truth": "HYBRID",
+      "pred": "HYBRID"
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "SQL",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "Python",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "AWS",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "Azure",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": true,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J062",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J071",
+      "task": "years",
+      "label": "years",
+      "truth": 0,
+      "pred": 0
+    },
+    {
+      "ref": "J071",
+      "task": "mode",
+      "label": "mode",
+      "truth": "HYBRID",
+      "pred": "HYBRID"
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "SQL",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Communication",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J071",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "degree",
+      "label": "degree",
+      "truth": "BACHELOR",
+      "pred": "BACHELOR"
+    },
+    {
+      "ref": "J088",
+      "task": "years",
+      "label": "years",
+      "truth": 2,
+      "pred": 2
+    },
+    {
+      "ref": "J088",
+      "task": "mode",
+      "label": "mode",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "AWS",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "Azure",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J088",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "degree",
+      "label": "degree",
+      "truth": "UNKNOWN",
+      "pred": "UNKNOWN"
+    },
+    {
+      "ref": "J089",
+      "task": "years",
+      "label": "years",
+      "truth": 6,
+      "pred": 6
+    },
+    {
+      "ref": "J089",
+      "task": "mode",
+      "label": "mode",
+      "truth": "REMOTE",
+      "pred": "REMOTE"
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "SQL",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "Python",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "AWS",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "Azure",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "JavaScript",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "CI/CD",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "Docker",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "Kubernetes",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "hard",
+      "label": "GCP",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Teamwork",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Communication",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Time Management",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Problem-Solving",
+      "truth": false,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Leadership",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Continuous Learning",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Adaptability",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Attention to Detail",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Responsibility",
+      "truth": true,
+      "pred": true
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Critical Thinking",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Customer Focus",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Resilience",
+      "truth": false,
+      "pred": false
+    },
+    {
+      "ref": "J089",
+      "task": "soft",
+      "label": "Creativity and Innovation",
+      "truth": false,
+      "pred": false
+    }
+  ]
+}

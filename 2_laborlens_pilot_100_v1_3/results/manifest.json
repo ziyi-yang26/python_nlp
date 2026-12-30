@@ -1,0 +1,19 @@
+{
+  "config": "1.3.0",
+  "files": {
+    "hard_skills.json": "db41959f66c760ba5c88510c157df5914356d36283992130aa551a581ef631a7",
+    "sentences.parquet": "75b7a5e8c5c6b715a25d3e6c2fbbd5141d7d91232229edc559f8472aa795156a",
+    "sampled_100.parquet": "36f4c19ae8994845bbaa5e2a97e8396aa5118a47d0776b37d364bf18745556fa",
+    "skill_evidence.parquet": "465f1f6f481e6e150c840654aea510d2ab23a4386df8ead1bb5cf9ed6f66267e",
+    "job_classification.parquet": "adc27b026996ce201db447ead870567f892bc3315720c28ee89774b68f44b7cb",
+    "silver_demand.json": "4ddd08918b7967f97f7320937be95d32d13f6e77e40b653377bbbb9f20b15d28",
+    "kaggle_input.jsonl": "10b2bd04d7edf0efd767740c6d96b9900d321efb749ee89a77365c7e2a2ba657"
+  },
+  "prompt_hash": "ebadd014c830ec62c599c76380bcf1314bb40ce5bd8b493b1672238b1162bfd4",
+  "dictionary_hash": "8ec3d34d4f012e877995f5da032675ea412c8c3f71ea6dabd61f46e449cc58a8",
+  "route_config": "f8611b4f490b95eaecfd4d504d6afe4bca307cb4e0d8969e71dad28f814131a5",
+  "candidates": 674,
+  "skill_tasks": 1181,
+  "model_invocations": 0,
+  "elapsed_seconds": 0.7960788329946809
+}

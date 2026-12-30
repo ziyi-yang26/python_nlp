@@ -1,0 +1,702 @@
+[
+  {
+    "ref": "J001",
+    "category_id": 1,
+    "reason": "協助 SQL 撈數、促銷數據整理",
+    "job_uid": "104:15178126",
+    "description_hash": "3f439e1e2ae0f38c3112780c901283bc9c95858bea22db685d3b288513c50bd6"
+  },
+  {
+    "ref": "J002",
+    "category_id": 1,
+    "reason": "觀測用戶行為與維護 Tableau 報表",
+    "job_uid": "104:14738786",
+    "description_hash": "81245b1ee4dcf944e45987c917a71e19c08e7881b291950d86796c70314b7d6a"
+  },
+  {
+    "ref": "J003",
+    "category_id": 1,
+    "reason": "需求訪談與分析專案，兼有預測模型維護",
+    "job_uid": "104:12456079",
+    "description_hash": "5ba7ced7893ef61ff34c7346f6618a9498fb67a17bdaec2fb17256dbcf829f82"
+  },
+  {
+    "ref": "J004",
+    "category_id": 6,
+    "reason": "以後端 API、金流串接與軟體模組為主，兼具數據職責",
+    "job_uid": "104:14646913",
+    "description_hash": "e1d57247323bb9143eea0234cf009de88c7fa050659ebfef3b64c328c3acc4f4"
+  },
+  {
+    "ref": "J005",
+    "category_id": 2,
+    "reason": "整合會員通路與資料平台",
+    "job_uid": "104:14606281",
+    "description_hash": "4f9d2b61b0bf05e5c518514b1a8dfeb37c0f7d7812ff856a10dd3188e61f4f1f"
+  },
+  {
+    "ref": "J006",
+    "category_id": 8,
+    "reason": "Angular 前端及 Node.js 後端皆負責",
+    "job_uid": "104:14488503",
+    "description_hash": "77614a73c9a1935abb6ae0978f7f080bd44202298d2924c795b0aa41e1bd2dff"
+  },
+  {
+    "ref": "J007",
+    "category_id": 3,
+    "reason": "會員分群與模型訓練",
+    "job_uid": "104:15126351",
+    "description_hash": "1ee6650975366dec9df52927f93c9f49db199892a2bfaa6d173a77d3200780bd"
+  },
+  {
+    "ref": "J008",
+    "category_id": 3,
+    "reason": "工業預測維護與流程優化",
+    "job_uid": "104:14928598",
+    "description_hash": "3df21ef57d0980e4d57832de20ed66abeea2440b44a787bf0f7fcbf4cc0c69cd"
+  },
+  {
+    "ref": "J009",
+    "category_id": 3,
+    "reason": "機器視覺分析與演算法研究",
+    "job_uid": "104:10675309",
+    "description_hash": "bebfd152c0f18150f3315d63a48e243486e70bd7bbe942bb7703fdfdf07dc8b2"
+  },
+  {
+    "ref": "J010",
+    "category_id": 4,
+    "reason": "深度學習工程與影像資料維護",
+    "job_uid": "104:10488667",
+    "description_hash": "dfb8b9a390b038e36c8d23d15e6e589f54b2cda72b73fa5a941fc976cf0f5b37"
+  },
+  {
+    "ref": "J011",
+    "category_id": 4,
+    "reason": "建模及部署",
+    "job_uid": "104:13634397",
+    "description_hash": "a413c459a5568ba0bb21797712d7345fb5a5a6a78946d7a7adbc2c69ae80bf8a"
+  },
+  {
+    "ref": "J012",
+    "category_id": 4,
+    "reason": "建立及調整模型",
+    "job_uid": "104:15507679",
+    "description_hash": "b3a471b3eb936ee56b065f946d8cba369b5ddb42bb0c99f80a8688dc06ccf849"
+  },
+  {
+    "ref": "J013",
+    "category_id": 17,
+    "reason": "系統整合與流程自動化，AI 用於輔助開發",
+    "job_uid": "104:15505388",
+    "description_hash": "fd2aea5d730d6e849116cf67432a3682fc526a5d9c67f8e0dc637512c0b6590f"
+  },
+  {
+    "ref": "J014",
+    "category_id": 5,
+    "reason": "將企業 AI 模型整合進業務系統",
+    "job_uid": "104:14977941",
+    "description_hash": "0a0917405f39547bdc42d9b927ac3389ee199fe24581d3078edd01450ce58dd1"
+  },
+  {
+    "ref": "J015",
+    "category_id": 17,
+    "reason": "網頁開發維護，僅提到使用 AI 工具，前後端不詳",
+    "job_uid": "104:15239199",
+    "description_hash": "6dcaeb093edbdaac0eca66a2940d9496e561e2a4fbd532dc727649e10ad71ffb"
+  },
+  {
+    "ref": "J016",
+    "category_id": 6,
+    "reason": "基金交易系統與 .NET 後端",
+    "job_uid": "104:15242800",
+    "description_hash": "ec08c62b5a97d4aad6694588be4aece5ab09da4a458fe94a5ef1d99e08b6c91f"
+  },
+  {
+    "ref": "J017",
+    "category_id": 6,
+    "reason": "伺服器開發與架構優化",
+    "job_uid": "104:15099064",
+    "description_hash": "e2870a25e714750bea6c375bfcf1395b7ad3159acba443431c8f2862ff1c7d93"
+  },
+  {
+    "ref": "J018",
+    "category_id": 6,
+    "reason": "SaaS 後端開發",
+    "job_uid": "104:15508286",
+    "description_hash": "48e442680915684a1b87d6d6b412da67a6e4c1898f1b4f3498344bc4e8ccbaa6"
+  },
+  {
+    "ref": "J019",
+    "category_id": 7,
+    "reason": "DCIM 前端開發",
+    "job_uid": "104:15340697",
+    "description_hash": "1c92f330a8c12b1f7e8d6dbaca30c9581b3a3f3e823175529b50f5c72ce37ec6"
+  },
+  {
+    "ref": "J020",
+    "category_id": 7,
+    "reason": "POS 店家平台的介面",
+    "job_uid": "104:11240715",
+    "description_hash": "2da3e3a2032031f6a36fd95e5051dd7bc681b12ddf2c8e013902ce09eb3d38a3"
+  },
+  {
+    "ref": "J021",
+    "category_id": 7,
+    "reason": "官網及前端開發",
+    "job_uid": "104:15508178",
+    "description_hash": "8fd47590ca57a7266b8feee5ce99ed4205eb560975ba98d912d1e00521dfe183"
+  },
+  {
+    "ref": "J022",
+    "category_id": 8,
+    "reason": ".NET MVC 及網頁全端",
+    "job_uid": "104:15127791",
+    "description_hash": "c7f27f27051d716e6304bae035245f068390c97df34aa41ac4b000f34f72e06a"
+  },
+  {
+    "ref": "J023",
+    "category_id": 8,
+    "reason": "線上證件照服務全端開發",
+    "job_uid": "104:15317880",
+    "description_hash": "c21c43a6dd4411a959b808788dc53705c092f3659d873ad858f6ad8f9c2bc0d2"
+  },
+  {
+    "ref": "J024",
+    "category_id": 8,
+    "reason": "智慧路燈管理平台全端",
+    "job_uid": "104:15377834",
+    "description_hash": "790bf6124c72716a3f94ef3dcf82c4336a1efaa952fe13056ec54dbd0d0494d0"
+  },
+  {
+    "ref": "J025",
+    "category_id": 9,
+    "reason": "CI/CD 與 OTA 發布",
+    "job_uid": "104:15453089",
+    "description_hash": "46e61f3ec896bcff2f7905d629f2bc64a4d1bae5148ae9fd6bb86f123ac34fa1"
+  },
+  {
+    "ref": "J026",
+    "category_id": 9,
+    "reason": "Azure 自動化發布",
+    "job_uid": "104:15364996",
+    "description_hash": "e675d4d60c2a2238fd2481c6420ccfb5b404769b3653340e08684ee940771fe1"
+  },
+  {
+    "ref": "J027",
+    "category_id": 9,
+    "reason": "基礎設施自動化與交付",
+    "job_uid": "104:13972916",
+    "description_hash": "e37a86a2a535b8c4bdfcb9201dd400661d87520824cfad66341bfc53dc9e3157"
+  },
+  {
+    "ref": "J028",
+    "category_id": 10,
+    "reason": "Azure 網路及雲端資源",
+    "job_uid": "104:14953628",
+    "description_hash": "9cca16ab987ba467aa9e1ea6c9f9888bca8b8f99897ae94ac92682163e4c0f5f"
+  },
+  {
+    "ref": "J029",
+    "category_id": 10,
+    "reason": "雲端服務交付與維運",
+    "job_uid": "104:14974027",
+    "description_hash": "8defb5bf88edde89288697406ae1b2cf7d4ea343e9fa911f401df9568c505bb2"
+  },
+  {
+    "ref": "J030",
+    "category_id": 10,
+    "reason": "雲端高可用架構",
+    "job_uid": "104:14437304",
+    "description_hash": "7ea5eefda69bc4de2baded36229ee161e42c6b2ca6087b3c52fda98f28377b7f"
+  },
+  {
+    "ref": "J031",
+    "category_id": 11,
+    "reason": "資料庫管理與效能調校",
+    "job_uid": "104:13785339",
+    "description_hash": "601cda59392945566a9a45be3cc2e99f03063f2e454c94143a106bb6c6b84b8d"
+  },
+  {
+    "ref": "J032",
+    "category_id": 11,
+    "reason": "Oracle 維護及備份",
+    "job_uid": "104:15507949",
+    "description_hash": "c4e98c59782d7a8731dc736391709d47fc3413751ef5ed03639197a8fec4fae1"
+  },
+  {
+    "ref": "J033",
+    "category_id": 11,
+    "reason": "MongoDB 管理",
+    "job_uid": "104:13288066",
+    "description_hash": "5cc15391035fa97ad90669174befc5d4bf13c8508c2c8307919b09148bccc997"
+  },
+  {
+    "ref": "J034",
+    "category_id": 12,
+    "reason": "帳號權限與系統維運",
+    "job_uid": "104:12601826",
+    "description_hash": "a39da24c63da4a5906d3df869513678728c60c5467a88e958664dd9a419f66da"
+  },
+  {
+    "ref": "J035",
+    "category_id": 12,
+    "reason": "主機與儲存維護",
+    "job_uid": "104:15496137",
+    "description_hash": "14a3e18d4c2614ff44bf9abf46a278660c3be6abc389eb2dcb81ddf997d90ab9"
+  },
+  {
+    "ref": "J036",
+    "category_id": 12,
+    "reason": "航空資訊系統維護",
+    "job_uid": "104:15120816",
+    "description_hash": "aa369c3167332a2a6fc94dcfe9ee1812b3131689d7ca36e0944fdd7453e0e940"
+  },
+  {
+    "ref": "J037",
+    "category_id": 13,
+    "reason": "軟體功能與自動化測試",
+    "job_uid": "104:15177746",
+    "description_hash": "db2a16afbea24ac8846a63b1cba13062582bbde32c157f780a7edd5564e63036"
+  },
+  {
+    "ref": "J038",
+    "category_id": 13,
+    "reason": "軟體模組與測試案例",
+    "job_uid": "104:14775442",
+    "description_hash": "4ec831b9533ffd76c2be149e99e301523c964203d371d2b0064731a81da471e7"
+  },
+  {
+    "ref": "J039",
+    "category_id": 13,
+    "reason": "功能及整合測試",
+    "job_uid": "104:10938127",
+    "description_hash": "87cb66f557e03a1594ac4e84f097289b2ece75c288752f48318ee27d36857c8d"
+  },
+  {
+    "ref": "J040",
+    "category_id": 14,
+    "reason": "Cisco 網路維運",
+    "job_uid": "104:12204735",
+    "description_hash": "8fe20208f934ab4d615cf8cfcb265e8e56d4cf58c2ce5fb3b6d38a3fea9d8761"
+  },
+  {
+    "ref": "J041",
+    "category_id": 14,
+    "reason": "網路、防火牆及設備規劃",
+    "job_uid": "104:14974783",
+    "description_hash": "7bec1a152b80883762e24386aaa2e18e991f8c06da51404df6f16995c3f5c867"
+  },
+  {
+    "ref": "J042",
+    "category_id": 14,
+    "reason": "網通設備維護",
+    "job_uid": "104:9008378",
+    "description_hash": "9462029389f60f9a30174a3ca413d990e420657c1aefda36100933c417d6e0b6"
+  },
+  {
+    "ref": "J043",
+    "category_id": 15,
+    "reason": "高可用性與運維自動化",
+    "job_uid": "104:15419086",
+    "description_hash": "f4cc6500d50271edfbf35f4f6c5ac7ca4109587b68b0523f3fa46f739b4f33df"
+  },
+  {
+    "ref": "J044",
+    "category_id": 15,
+    "reason": "可觀測性與平台維運，兼有雲端職責",
+    "job_uid": "104:15465252",
+    "description_hash": "6e0afd1c1e970582ab6cebf98c0d7c8593f670cb4309d38fb8019b393590b1fb"
+  },
+  {
+    "ref": "J045",
+    "category_id": 12,
+    "reason": "機房、儲存、帳號與內部系統維護",
+    "job_uid": "104:14941487",
+    "description_hash": "2546057d3d36bd460ce6cfbb67e4a88a72c66dcf88606257a30a5c4e555d924d"
+  },
+  {
+    "ref": "J046",
+    "category_id": 16,
+    "reason": "業務行政",
+    "job_uid": "104:15296970",
+    "description_hash": "63253730a0302af7bec2233118f0024819ac033a90e7bf0b18188549b94e4bb0"
+  },
+  {
+    "ref": "J047",
+    "category_id": 16,
+    "reason": "行政與電話接聽",
+    "job_uid": "104:13032237",
+    "description_hash": "ec24fc11051e6889edbfe260bf8d4a1468b283d115d4c59664e995011ae431e9"
+  },
+  {
+    "ref": "J048",
+    "category_id": 12,
+    "reason": "主機、虛擬化與備份為主，資安為協助事項",
+    "job_uid": "104:14280639",
+    "description_hash": "ae18b3e983eec41d475774722b80ee00d22dce9845b878b820b5f97a0762f24d"
+  },
+  {
+    "ref": "J049",
+    "category_id": 17,
+    "reason": "Android 行動開發",
+    "job_uid": "104:14505791",
+    "description_hash": "feb27b8dbc33312a27e7e94938cb1571f6cf0aa63ab9a4e70df4dfe9b02c770d"
+  },
+  {
+    "ref": "J050",
+    "category_id": 17,
+    "reason": "資安弱點分析",
+    "job_uid": "104:13600207",
+    "description_hash": "22f3e71b8edce61c8a00698523bf407e9c1a9ecf07c19053e2dca1ace2ac4c5b"
+  },
+  {
+    "ref": "J051",
+    "category_id": 1,
+    "reason": "Firefox 遙測分析",
+    "job_uid": "HF:greenhouse:mozilla:8324482",
+    "description_hash": "6991766e99d573b5ebf653eb97a0420d42c1258404db6665b2c5d5ca52737196"
+  },
+  {
+    "ref": "J052",
+    "category_id": 1,
+    "reason": "投資產品成效分析",
+    "job_uid": "HF:greenhouse:n26:8203962",
+    "description_hash": "af1571fb283acae73287f62031f3fd2d362e91d0097c3bfb423185f42228eaa3"
+  },
+  {
+    "ref": "J053",
+    "category_id": 1,
+    "reason": "行銷實驗與增量分析",
+    "job_uid": "HF:greenhouse:wargamingen:8416940",
+    "description_hash": "bdae12834daa457d8e9d6397c82dff15772bd0c9993e758d54ef337e355c9f08"
+  },
+  {
+    "ref": "J054",
+    "category_id": 2,
+    "reason": "資料管線與維度模型",
+    "job_uid": "HF:ashby:everfield:7dbbaaf8-c1da-4d25-a4f9-933914d61e3a",
+    "description_hash": "5d4288bf299e2e9af5f226581c3a6e3440d430edbba1de0f81835a3336926215"
+  },
+  {
+    "ref": "J055",
+    "category_id": 2,
+    "reason": "供應鏈資料模型及管線",
+    "job_uid": "HF:greenhouse:oura:4547314009",
+    "description_hash": "83edcca988a814f098fd0e32985d544aa0454b8f8086ab557373df56a0036896"
+  },
+  {
+    "ref": "J056",
+    "category_id": 2,
+    "reason": "資料轉換與結構維護",
+    "job_uid": "HF:greenhouse:ignitedigital:5325236008",
+    "description_hash": "99b1a7344661fe64fafb0cb33e31f12bf593ec2a73888dcb76d78d1c633f648f"
+  },
+  {
+    "ref": "J057",
+    "category_id": 3,
+    "reason": "AI 產品品質評估，兼有工程職責",
+    "job_uid": "HF:greenhouse:clearstreet:8223266",
+    "description_hash": "2d19081c58077839996b6bacabbeafc1e1fbf22a63b1ee79ebe18b07411fcabe"
+  },
+  {
+    "ref": "J058",
+    "category_id": 3,
+    "reason": "產品指標及統計模型",
+    "job_uid": "HF:ashby:conveo:14c0a90f-09a1-420d-b9b6-226747e1ef9b",
+    "description_hash": "aae76312f5c60937aefb7ab22b4b5d4bdb3f79e29c3cabab9e33bf519cb250ac"
+  },
+  {
+    "ref": "J059",
+    "category_id": 3,
+    "reason": "統計與資料科學模型，兼生產部署",
+    "job_uid": "HF:greenhouse:cloudbeds:4764660005",
+    "description_hash": "1fe814a5f2ed67f2e887891c8cbb6a048d1955ab50da4f764e2fa12b07b4cefd"
+  },
+  {
+    "ref": "J060",
+    "category_id": 4,
+    "reason": "ML 模型與資料分析",
+    "job_uid": "HF:ashby:haystacknews:8df96064-7ce4-4f15-bc88-2f01820a9724",
+    "description_hash": "3f259aba62b25f76e19f96f00e3edce22ab180ce4acbb11a7c6ccbe9735d2216"
+  },
+  {
+    "ref": "J061",
+    "category_id": 4,
+    "reason": "基礎模型的後端基礎設施",
+    "job_uid": "HF:ashby:prior-labs:93ef6100-091d-46f5-8f73-3843fe993ede",
+    "description_hash": "e25e5887827d227a4af0361c53b5605cf76fe13f5b0adcd34fb9865909aae8e6"
+  },
+  {
+    "ref": "J062",
+    "category_id": 4,
+    "reason": "AI 與 ML 平台工程",
+    "job_uid": "HF:ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:573e12fc-c277-494d-8aee-99bac7984255",
+    "description_hash": "f965ab3186af3059fcbe6f850bf8327af95bea7bf2cbc0fa987c72e12583dc76"
+  },
+  {
+    "ref": "J063",
+    "category_id": 5,
+    "reason": "代理工作流與治理",
+    "job_uid": "HF:ashby:unlearn:8f194bba-0d69-4740-8360-bc6c025639a5",
+    "description_hash": "b6493d96279ff2b2ce5a1e2c37edda0e01d4055b5607b48e844ac14ac896f25c"
+  },
+  {
+    "ref": "J064",
+    "category_id": 5,
+    "reason": "跨部門導入 AI 代理",
+    "job_uid": "HF:ashby:cognition:8e4c141b-ca44-459d-a842-474f6e090da1",
+    "description_hash": "233b06c7b0d4c8ef3e5fffb80137b160ce0d809ab1d505593fd22c495c08f13e"
+  },
+  {
+    "ref": "J065",
+    "category_id": 5,
+    "reason": "採購 AI 產品與預測",
+    "job_uid": "HF:lever:coupa:ce5daa27-c5a2-44ca-ac1d-94b6d2e975bd",
+    "description_hash": "61acfd5c6aadc88b076c2cd3c07cacbe7b4bd7c97c9ac345da174ce4df4778e7"
+  },
+  {
+    "ref": "J066",
+    "category_id": 6,
+    "reason": "AI 代理後端",
+    "job_uid": "HF:ashby:hebbia-ai:1c18a253-3c4d-4e5a-952d-cd35ba690ea7",
+    "description_hash": "7fc5868d970fd3828843b8b61cd3d8dfae41645120c7b7d0fc9a1db15545aa6c"
+  },
+  {
+    "ref": "J067",
+    "category_id": 6,
+    "reason": "視覺系統後端",
+    "job_uid": "HF:lever:doxel:1cd32e4c-9c21-4c86-ab89-d0fb23676b7e",
+    "description_hash": "41e758cb437577e349cad0cfcb1685527499a4e61d4bef2652746a9f3642adce"
+  },
+  {
+    "ref": "J068",
+    "category_id": 6,
+    "reason": "後端服務與資料系統",
+    "job_uid": "HF:greenhouse:placerlabs:8220702003",
+    "description_hash": "1ca830d756bf2b34f075a3996af1078965a8209f04d0a03cc836d71edbebbbd4"
+  },
+  {
+    "ref": "J069",
+    "category_id": 7,
+    "reason": "前端軟體開發",
+    "job_uid": "HF:greenhouse:sumologic:8415608",
+    "description_hash": "a9283bd558360b9dad3a85dee094787545908b3c5f10eefc0ffc98fae45315b4"
+  },
+  {
+    "ref": "J070",
+    "category_id": 7,
+    "reason": "React 客戶端介面",
+    "job_uid": "HF:greenhouse:via:8627735002",
+    "description_hash": "a66193c9be5c37d2e7ba6022ded68d7aafb6d5b1143b80c6d7872b0cefc534bf"
+  },
+  {
+    "ref": "J071",
+    "category_id": 7,
+    "reason": "前端元件",
+    "job_uid": "HF:greenhouse:d3:4915213008",
+    "description_hash": "eff3f8ec18cb3af33824fd73ed9499de4673c65b3b09530667adfbca1c6bae1f"
+  },
+  {
+    "ref": "J072",
+    "category_id": 8,
+    "reason": "AI 產品全端應用",
+    "job_uid": "HF:greenhouse:seatgeek:8357322",
+    "description_hash": "ee79c8c2c0ac88bc800e35378f7e70adaffda32368dedede6efc026364fe850c"
+  },
+  {
+    "ref": "J073",
+    "category_id": 8,
+    "reason": "感測資料應用全端",
+    "job_uid": "HF:ashby:matter-intelligence:b122cacf-2906-4973-aff0-811b08da0463",
+    "description_hash": "8cade3b8bb3e45508387ce902656e80ec30a06605a08f570d0dfabf796e6bebd"
+  },
+  {
+    "ref": "J074",
+    "category_id": 8,
+    "reason": "前後端軟體與資料庫",
+    "job_uid": "HF:lever:jitxinc:58b4ceee-01c2-4397-80d7-48560d763d73",
+    "description_hash": "7219cb317e699d6fac6de91076f60431452f0a04f7e546a1fadbafbd514080b7"
+  },
+  {
+    "ref": "J075",
+    "category_id": 9,
+    "reason": "設施即程式碼與部署",
+    "job_uid": "HF:greenhouse:quantifind:7975362",
+    "description_hash": "8ae3027e627e3542e302b5f3b40384ec2bc630caa4f5aecbcc35057c9dfa85ff"
+  },
+  {
+    "ref": "J076",
+    "category_id": 9,
+    "reason": "雲端環境自動化部署",
+    "job_uid": "HF:greenhouse:mastercontrol:4740911005",
+    "description_hash": "311115ebe4f1f500a8357ff9e974f8a37d5849df195887657634a32da045697a"
+  },
+  {
+    "ref": "J077",
+    "category_id": 9,
+    "reason": "持續交付與基礎設施",
+    "job_uid": "HF:ashby:enclave:0989fe8b-e62b-4521-9ea7-1f430f521905",
+    "description_hash": "4812cc2dc909d6cc333a50fadd53e2bc119240202c02058488cf6ffafea2c4c8"
+  },
+  {
+    "ref": "J078",
+    "category_id": 10,
+    "reason": "混合雲架構與維護",
+    "job_uid": "HF:greenhouse:rampanttechnologies:5445669008",
+    "description_hash": "f4af36c84d2e396717fb74132861fa64c908eb45cac0ef04debfb5523c7d759a"
+  },
+  {
+    "ref": "J079",
+    "category_id": 10,
+    "reason": "雲端環境設計與安全",
+    "job_uid": "HF:gem:firestorm:am9icG9zdDpnnXQwIV5yObTKeUYzuTRg",
+    "description_hash": "c3b70eabb8a549224e0eafb7ba1b120dc345be28efd49beea80303317b343636"
+  },
+  {
+    "ref": "J080",
+    "category_id": 10,
+    "reason": "雲端工程顧問，兼後端開發",
+    "job_uid": "HF:lever:netlight:d198e2cf-c988-4c66-9a97-fa94f25d770f",
+    "description_hash": "e0558f94f75d5c806ae263f3f87361bf2664ed5dfe4909a34f369ef0b985a431"
+  },
+  {
+    "ref": "J081",
+    "category_id": 11,
+    "reason": "雲端資料庫管理",
+    "job_uid": "HF:lever:questanalytics:8dcd89f7-4408-42ef-94d2-f31f66003b16",
+    "description_hash": "fed5436f89b9598f1440982a08c5ccbe6711a70a0e9a516b62b61242841adb3c"
+  },
+  {
+    "ref": "J082",
+    "category_id": 11,
+    "reason": "Snowflake 效能調校",
+    "job_uid": "HF:greenhouse:mks2technologies:6298237004",
+    "description_hash": "43cd90d4db81d673aa46f53f70d71f01c0289c92470cd6870fa4ec7972d4ed48"
+  },
+  {
+    "ref": "J083",
+    "category_id": 11,
+    "reason": "支付資料庫復原",
+    "job_uid": "HF:lever:inpay-2:a80c5d7c-ce59-435a-ab47-737ec8cd40bb",
+    "description_hash": "74a07d71e99e87cf9afc2247ee75a7b9999d05c3b9a68927929837fe0460a2e6"
+  },
+  {
+    "ref": "J084",
+    "category_id": 12,
+    "reason": "IT 基礎架構營運",
+    "job_uid": "HF:greenhouse:elastic:8395756",
+    "description_hash": "0f61e03559c5ec6debf3cc91c7a1396c882d89df3a0a1dd5043ed686cf941840"
+  },
+  {
+    "ref": "J085",
+    "category_id": 12,
+    "reason": "內部系統稽核與整合",
+    "job_uid": "HF:ashby:lambda:431ae818-7bde-48d6-97d4-ccd9c98ba35a",
+    "description_hash": "2ab807175cf66ad5c933b2b74ff2681df5632280d03f0968a7ffe5718450d970"
+  },
+  {
+    "ref": "J086",
+    "category_id": 12,
+    "reason": "企業 SaaS 及端點管理",
+    "job_uid": "HF:ashby:preply:05b1e94b-6dd4-4e79-901d-8e5601bda56f",
+    "description_hash": "c2273299bfe9f4c064aa67e47d57328925c45f2d2231febe1103c42a4db8beb7"
+  },
+  {
+    "ref": "J087",
+    "category_id": 13,
+    "reason": "自動化測試框架",
+    "job_uid": "HF:gem:key-to-web3:am9icG9zdDoU-gV6gsy6wUosCz5zACno",
+    "description_hash": "d845d51c9d728ede26c3cddfd314286a94f3ba545ea0b1481e9de7ac51d995f3"
+  },
+  {
+    "ref": "J088",
+    "category_id": 13,
+    "reason": "手動測試",
+    "job_uid": "HF:greenhouse:arcanaanalytics:4021514009",
+    "description_hash": "f10907c88811c8d099a58bd2a76f0c455d4382fe94d8bada6c65811e830956de"
+  },
+  {
+    "ref": "J089",
+    "category_id": 13,
+    "reason": "整合與冒煙測試",
+    "job_uid": "HF:greenhouse:crossriverbank:8009789003",
+    "description_hash": "38c450bc7623d4b15c538660a19de622d50f0e15dfe2e9a845fa73d54123d7ad"
+  },
+  {
+    "ref": "J090",
+    "category_id": 14,
+    "reason": "網路自動化",
+    "job_uid": "HF:greenhouse:mongodb:8173399",
+    "description_hash": "d6c8064ffcb746b380bc170cc1ea13abf3b8dd451a08e594124c1f8b5ca1c326"
+  },
+  {
+    "ref": "J091",
+    "category_id": 14,
+    "reason": "網路設備部署",
+    "job_uid": "HF:greenhouse:c3el:4925248007",
+    "description_hash": "ae58642a123fe5bc679d64e72f99efeda21e018032a05c78a871b3cd250b4213"
+  },
+  {
+    "ref": "J092",
+    "category_id": 14,
+    "reason": "企業網路管理",
+    "job_uid": "HF:ashby:netgear:7e8b5d1e-cc83-4014-9e65-f9e80e934e06",
+    "description_hash": "93023c303efca23e0ce0c6120a9e308be22fb21f8849c75b3c77014f51126804"
+  },
+  {
+    "ref": "J093",
+    "category_id": 15,
+    "reason": "AWS 可靠性與發布",
+    "job_uid": "HF:ashby:tabs:67bdf965-fb8b-4cbd-b852-50e453dfe10d",
+    "description_hash": "f5998f5937f15bb67b3a404ee0f346ae2403f883dc070ef4d37cead58ba4d4e8"
+  },
+  {
+    "ref": "J094",
+    "category_id": 15,
+    "reason": "交易測試環境可靠性",
+    "job_uid": "HF:greenhouse:drweng:7921972",
+    "description_hash": "222943d1b41edb71d9443077a4a7eace2a9c9c0caa9e0ddd689a09202095c31c"
+  },
+  {
+    "ref": "J095",
+    "category_id": 15,
+    "reason": "平台可靠性工程",
+    "job_uid": "HF:greenhouse:elastic:8232131",
+    "description_hash": "1cf5eaa559672c5db840f4251245ca3e7289be81ce3157d476b40bad71709478"
+  },
+  {
+    "ref": "J096",
+    "category_id": 16,
+    "reason": "成本會計",
+    "job_uid": "HF:greenhouse:reolink:4514248009",
+    "description_hash": "2336ea4f992f77e6d9f4223122e9a1dfd8a0a67b358ae14e76372d068663e8c0"
+  },
+  {
+    "ref": "J097",
+    "category_id": 16,
+    "reason": "加護護理",
+    "job_uid": "HF:workday:adventhealth:/job/ADVENTHEALTH-DAYTONA-BEACH/Registered-Nurse-Medical-ICU_R-0400830",
+    "description_hash": "9ccfd7f09a31640fa20682b83231da1ec370e4970cb9790263fbb43d780bab05"
+  },
+  {
+    "ref": "J098",
+    "category_id": 16,
+    "reason": "居家護理",
+    "job_uid": "HF:greenhouse:bayada:8936334002",
+    "description_hash": "c5948caa155d09f945b6e7d25b1aaf36dcec36f4485f2477f43adb6fa6f2d5a9"
+  },
+  {
+    "ref": "J099",
+    "category_id": 17,
+    "reason": "iOS 行動軟體",
+    "job_uid": "HF:gem:vamo-xyz:am9icG9zdDqs11CFcSA2Wa9g18hUDmuS",
+    "description_hash": "aaf8bb0efb1d238a4bfc11420279ee429b3ba5ad49b25a7994d8895125fb555a"
+  },
+  {
+    "ref": "J100",
+    "category_id": 17,
+    "reason": "Android 行動開發",
+    "job_uid": "HF:greenhouse:konradgroup:8222708003",
+    "description_hash": "9c9eab469ff1d700991c4120f2d27c8383a7b4b11390f6fe6ff9102e0619871c"
+  }
+]

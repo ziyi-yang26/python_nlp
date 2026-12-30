@@ -1,0 +1,85 @@
+{
+  "version": "1.3.0",
+  "dictionary": "1.2",
+  "model_version": "Qwen3-8B-4bit:planned-v1",
+  "prompt_version": "skills-1.3.0",
+  "audit_seed": 42,
+  "audit_rate": 0.1,
+  "strategies": {
+    "conservative": {
+      "name": "保守",
+      "threshold": 20
+    },
+    "balanced": {
+      "name": "平衡",
+      "threshold": 40
+    },
+    "aggressive": {
+      "name": "積極",
+      "threshold": 60
+    }
+  },
+  "weights": {
+    "CONFLICT": [
+      50,
+      "同職缺的必要與加分證據衝突"
+    ],
+    "NEGATION": [
+      50,
+      "否定或例外用語"
+    ],
+    "ALTERNATIVE": [
+      40,
+      "擇一或替代條件"
+    ],
+    "CROSS_SENTENCE": [
+      40,
+      "須參照相鄰條件"
+    ],
+    "MIXED": [
+      35,
+      "必要與加分條件混用"
+    ],
+    "EXAMPLE": [
+      30,
+      "舉例或技術清單"
+    ],
+    "IMPLICIT": [
+      30,
+      "工作行為可能隱含技能要求"
+    ],
+    "AMBIGUOUS": [
+      25,
+      "詞義或技能範圍需確認"
+    ],
+    "SHARED_VERB": [
+      20,
+      "多項技能共用動詞"
+    ],
+    "UNKNOWN_SECTION": [
+      10,
+      "沒有明確段落標題"
+    ]
+  },
+  "always_gpu": [
+    "CONFLICT",
+    "NEGATION",
+    "ALTERNATIVE",
+    "CROSS_SENTENCE",
+    "MIXED"
+  ],
+  "patterns": {
+    "preferred": "加分|尤佳|為佳|者佳|經驗佳|優先考慮|佳者|非常歡迎|[（(]佳[)）]|\\b(?:preferred|preferably|nice.to.have|bonus|desirable|a (?:strong )?plus|helpful|also welcome|stand out)\\b",
+    "required": "必須|必要|必備|須具備|需具備|需熟悉|精通|至少具備|\\b(?:must|mandatory|is required|are required|essential|required skills)\\b",
+    "ability": "熟悉|熟練|具備|具.{0,15}經驗|擅長|(?<!即時)掌握|能獨立|了解|相關經驗|熟[A-Z]|年以[上內]|\\b(?:experience (?:in|with|using|developing|working|building|managing|testing|of)|proficien\\w*|expertise|knowledge of|familiar\\w* with|hands.on|skilled in|fluency|understanding of|ability to|comfortable with|years? of|strong in|background in)\\b",
+    "negative": "不要求|不一定|無需|無須|不需要|不強制|非必要|不必|毋須|免具備|非必須|\\b(?:not|doesn['’]t|isn['’]t|needn't|no (?:prior )?(?:knowledge|experience)|without (?:prior )?(?:knowledge|experience)|except|optional|waived)\\b",
+    "alternative": "擇一|選一|其中一|至少(?:一|兩|二|三|\\d+)(?:項|種|個)|任一|二選一|或其[他它]|(?:^|[^\\w])(?:one|either|any|some) of\\b|\\bat least (?:one|two|three|\\d+)\\b|\\b(?:or equivalent|or similar|in lieu of|either)\\b",
+    "example": "例如|舉例|諸如|[（(，、：\\s]如[：:\\sA-Za-z]|包含但不限|如同|\\bsuch as\\b|\\bfor example\\b|\\be\\.?g\\.?(?:\\s|,)|\\bincluding\\b",
+    "context": "以上(?:各項|技能|技術|皆|條件)|上述|其中.{0,18}(?:到職|可於|非必要|可擇|加分|即可)|到職後.{0,10}學習|可替代|不要求.{0,12}都會|\\b(?:the above|these (?:skills|tools|technologies)|can be learned|in lieu of|alternatively|instead of)\\b",
+    "task": "負責|操作|打造|工作內容|設計|開發|處理|調整|執行|實作|部署|分析|撰寫|維護|建立|運用|管理|維運|維修|支援|優化|測試|協助|透過|排除|使用|建置|研究|訓練|搭建|建構|導入|整合|監控|串接|制定|規劃|推動|\\b(?:develop|build|manage|design|work|maintain|support|write|deploy|operate|monitor|implement|provide|create|deliver|collaborate|optimize|improve|contribute|own|drive|use|designing|ensure|designs|implementing|developing|leading|leverage|lead|debug|test|partner|analyze|assist|perform|troubleshoot|automate|integrate|configure|responsible for)\\b",
+    "environment": "團隊.{0,10}(?:採用|使用)|(?:本公司|我們).{0,10}(?:採用|使用|技術棧)|技術環境|技術堆疊|\\b(?:our (?:tech|stack|team|platform|product)|tech(?:nology)? stack|we use|built (?:on|with)|our software|our infrastructure)\\b",
+    "heading_required": "^(?:具備條件|技能條件|工作需求|條件需求|專業條件|職位需求|您應具備|你需要具備|具備以下能力|技術能力|專業能力|所需條件|基本條件|應徵資格|基本資格|資格要求|能力要求|必備條件|必要條件|職務條件|What are we looking for|What you bring|What we(?:'|’)re looking for|What we look for|What you'll need|What you need|Your profile|About you|Minimum qualifications|Skills and Experience|Your qualifications|Qualifications|Requirements|Required|Must haves?)$",
+    "heading_preferred": "^(?:加分項目|加分條件|其他加分|加分|優先條件|Nice.to.haves?|Preferred qualifications|Bonuses|Bonus points|Preferred Skills|Would be a plus)$",
+    "heading_task": "^(?:您將參與|工作內容|職務內容|職務說明|工作職責|工作項目|主要職責|職責|Your responsibilities|What you will do|What you'll do|Responsibilities|About the role)$"
+  }
+}

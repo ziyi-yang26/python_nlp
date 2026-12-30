@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "sentence_id": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Sentence Id"
+    },
+    "section_id": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Section Id"
+    },
+    "section": {
+      "title": "Section",
+      "type": "string"
+    },
+    "evidence": {
+      "title": "Evidence",
+      "type": "string"
+    },
+    "evidence_start": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Evidence Start"
+    },
+    "evidence_end": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Evidence End"
+    },
+    "skill_id": {
+      "title": "Skill Id",
+      "type": "string"
+    },
+    "skill_name_zh": {
+      "title": "Skill Name Zh",
+      "type": "string"
+    },
+    "skill_type": {
+      "enum": [
+        "TOOL",
+        "PLATFORM",
+        "METHOD",
+        "CAPABILITY"
+      ],
+      "title": "Skill Type",
+      "type": "string"
+    },
+    "dictionary_version": {
+      "title": "Dictionary Version",
+      "type": "string"
+    },
+    "skill_source": {
+      "enum": [
+        "DESCRIPTION",
+        "PC_SKILLS"
+      ],
+      "title": "Skill Source",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "enum": [
+          "DESCRIPTION",
+          "PC_SKILLS"
+        ],
+        "type": "string"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "confidence_level": {
+      "enum": [
+        "HIGH",
+        "MEDIUM"
+      ],
+      "title": "Confidence Level",
+      "type": "string"
+    },
+    "evidence_count": {
+      "title": "Evidence Count",
+      "type": "integer"
+    },
+    "pc_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Pc Code"
+    },
+    "skill": {
+      "title": "Skill",
+      "type": "string"
+    },
+    "skill_group": {
+      "title": "Skill Group",
+      "type": "string"
+    },
+    "raw_skill": {
+      "title": "Raw Skill",
+      "type": "string"
+    },
+    "demand_level": {
+      "enum": [
+        "MENTIONED",
+        "REQUIRED",
+        "PREFERRED",
+        "UNSPECIFIED"
+      ],
+      "title": "Demand Level",
+      "type": "string"
+    },
+    "possible_alternative": {
+      "title": "Possible Alternative",
+      "type": "boolean"
+    },
+    "method": {
+      "enum": [
+        "REGEX",
+        "CONTEXT_RULE",
+        "EXACT_ALIAS"
+      ],
+      "title": "Method",
+      "type": "string"
+    }
+  },
+  "required": [
+    "sentence_id",
+    "section_id",
+    "section",
+    "evidence",
+    "evidence_start",
+    "evidence_end",
+    "skill_id",
+    "skill_name_zh",
+    "skill_type",
+    "dictionary_version",
+    "skill_source",
+    "sources",
+    "confidence_level",
+    "evidence_count",
+    "pc_code",
+    "skill",
+    "skill_group",
+    "raw_skill",
+    "demand_level",
+    "possible_alternative",
+    "method"
+  ],
+  "title": "Skill",
+  "type": "object"
+}

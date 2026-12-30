@@ -1,0 +1,862 @@
+[
+  {
+    "name": "Python",
+    "group": "程式語言",
+    "pattern": "Python"
+  },
+  {
+    "name": "SQL",
+    "group": "程式語言",
+    "pattern": "SQL"
+  },
+  {
+    "name": "Java",
+    "group": "程式語言",
+    "pattern": "Java"
+  },
+  {
+    "name": "JavaScript",
+    "group": "程式語言",
+    "pattern": "JavaScript|JS"
+  },
+  {
+    "name": "TypeScript",
+    "group": "程式語言",
+    "pattern": "TypeScript|TS"
+  },
+  {
+    "name": "C#",
+    "group": "程式語言",
+    "pattern": "C\\#"
+  },
+  {
+    "name": "C++",
+    "group": "程式語言",
+    "pattern": "C\\+\\+"
+  },
+  {
+    "name": "Go",
+    "group": "程式語言",
+    "pattern": "Golang|Go(?=,|/|\\s+programming)"
+  },
+  {
+    "name": "R",
+    "group": "程式語言",
+    "pattern": "(?-i:R)(?=[,，、/)]|\\s+programming)"
+  },
+  {
+    "name": "Scala",
+    "group": "程式語言",
+    "pattern": "Scala"
+  },
+  {
+    "name": "Kotlin",
+    "group": "程式語言",
+    "pattern": "Kotlin"
+  },
+  {
+    "name": "PHP",
+    "group": "程式語言",
+    "pattern": "PHP"
+  },
+  {
+    "name": "Rust",
+    "group": "程式語言",
+    "pattern": "Rust"
+  },
+  {
+    "name": "Ruby",
+    "group": "程式語言",
+    "pattern": "Ruby"
+  },
+  {
+    "name": "Bash",
+    "group": "程式語言",
+    "pattern": "Bash"
+  },
+  {
+    "name": "Shell",
+    "group": "程式語言",
+    "pattern": "Shell"
+  },
+  {
+    "name": "PowerShell",
+    "group": "程式語言",
+    "pattern": "PowerShell"
+  },
+  {
+    "name": "Perl",
+    "group": "程式語言",
+    "pattern": "Perl"
+  },
+  {
+    "name": "Swift",
+    "group": "程式語言",
+    "pattern": "Swift"
+  },
+  {
+    "name": "Dart",
+    "group": "程式語言",
+    "pattern": "Dart"
+  },
+  {
+    "name": "MySQL",
+    "group": "資料庫",
+    "pattern": "MySQL"
+  },
+  {
+    "name": "PostgreSQL",
+    "group": "資料庫",
+    "pattern": "Postgres(?:ql)?"
+  },
+  {
+    "name": "MongoDB",
+    "group": "資料庫",
+    "pattern": "Mongo\\s?DB"
+  },
+  {
+    "name": "SQL Server",
+    "group": "資料庫",
+    "pattern": "(?:MS\\s?)?SQL\\s*Server|MSSQL|MS SQL"
+  },
+  {
+    "name": "Oracle DB",
+    "group": "資料庫",
+    "pattern": "Oracle(?: Database| DB)?(?! Cloud)"
+  },
+  {
+    "name": "Redis",
+    "group": "資料庫",
+    "pattern": "Redis"
+  },
+  {
+    "name": "NoSQL",
+    "group": "資料庫",
+    "pattern": "NoSQL"
+  },
+  {
+    "name": "MariaDB",
+    "group": "資料庫",
+    "pattern": "MariaDB"
+  },
+  {
+    "name": "DynamoDB",
+    "group": "資料庫",
+    "pattern": "DynamoDB"
+  },
+  {
+    "name": "Cassandra",
+    "group": "資料庫",
+    "pattern": "Cassandra"
+  },
+  {
+    "name": "SQLite",
+    "group": "資料庫",
+    "pattern": "SQLite"
+  },
+  {
+    "name": "Snowflake",
+    "group": "資料庫",
+    "pattern": "Snowflake"
+  },
+  {
+    "name": "BigQuery",
+    "group": "資料庫",
+    "pattern": "BigQuery"
+  },
+  {
+    "name": "Redshift",
+    "group": "資料庫",
+    "pattern": "Redshift"
+  },
+  {
+    "name": "PL/SQL",
+    "group": "資料庫",
+    "pattern": "PL/SQL"
+  },
+  {
+    "name": "Apache Spark",
+    "group": "資料工程",
+    "pattern": "(?:Apache )?Spark"
+  },
+  {
+    "name": "PySpark",
+    "group": "資料工程",
+    "pattern": "PySpark"
+  },
+  {
+    "name": "Hadoop",
+    "group": "資料工程",
+    "pattern": "Hadoop"
+  },
+  {
+    "name": "Hive",
+    "group": "資料工程",
+    "pattern": "Hive"
+  },
+  {
+    "name": "Apache Kafka",
+    "group": "資料工程",
+    "pattern": "(?:Apache )?Kafka"
+  },
+  {
+    "name": "Flink",
+    "group": "資料工程",
+    "pattern": "Flink"
+  },
+  {
+    "name": "Apache Airflow",
+    "group": "資料工程",
+    "pattern": "(?:Apache )?Airflow"
+  },
+  {
+    "name": "dbt",
+    "group": "資料工程",
+    "pattern": "dbt"
+  },
+  {
+    "name": "Databricks",
+    "group": "資料工程",
+    "pattern": "Databricks"
+  },
+  {
+    "name": "ETL",
+    "group": "資料工程",
+    "pattern": "ETL"
+  },
+  {
+    "name": "ELT",
+    "group": "資料工程",
+    "pattern": "ELT"
+  },
+  {
+    "name": "Delta Lake",
+    "group": "資料工程",
+    "pattern": "Delta Lake"
+  },
+  {
+    "name": "Data Warehouse",
+    "group": "資料工程",
+    "pattern": "data warehous(?:e|ing)|資料倉儲"
+  },
+  {
+    "name": "Data Lake",
+    "group": "資料工程",
+    "pattern": "data lakes?|資料湖"
+  },
+  {
+    "name": "MQTT",
+    "group": "資料工程",
+    "pattern": "MQTT"
+  },
+  {
+    "name": "PyTorch",
+    "group": "機器學習",
+    "pattern": "PyTorch"
+  },
+  {
+    "name": "TensorFlow",
+    "group": "機器學習",
+    "pattern": "TensorFlow"
+  },
+  {
+    "name": "Keras",
+    "group": "機器學習",
+    "pattern": "Keras"
+  },
+  {
+    "name": "Scikit-learn",
+    "group": "機器學習",
+    "pattern": "scikit.learn|sklearn"
+  },
+  {
+    "name": "Pandas",
+    "group": "機器學習",
+    "pattern": "Pandas"
+  },
+  {
+    "name": "NumPy",
+    "group": "機器學習",
+    "pattern": "NumPy"
+  },
+  {
+    "name": "MLflow",
+    "group": "機器學習",
+    "pattern": "MLflow"
+  },
+  {
+    "name": "MLOps",
+    "group": "機器學習",
+    "pattern": "MLOps"
+  },
+  {
+    "name": "RAG",
+    "group": "機器學習",
+    "pattern": "RAG"
+  },
+  {
+    "name": "LLM",
+    "group": "機器學習",
+    "pattern": "LLMs?|large language models?|大型語言模型|大語言模型"
+  },
+  {
+    "name": "LangChain",
+    "group": "機器學習",
+    "pattern": "LangChain"
+  },
+  {
+    "name": "AI Agent",
+    "group": "機器學習",
+    "pattern": "AI agents?|agentic (?:AI|workflows?)|AI 代理"
+  },
+  {
+    "name": "Machine Learning",
+    "group": "機器學習",
+    "pattern": "machine learning|機器學習"
+  },
+  {
+    "name": "Deep Learning",
+    "group": "機器學習",
+    "pattern": "deep learning|深度學習"
+  },
+  {
+    "name": "NLP",
+    "group": "機器學習",
+    "pattern": "NLP|natural language processing|自然語言處理"
+  },
+  {
+    "name": "Computer Vision",
+    "group": "機器學習",
+    "pattern": "computer vision|電腦視覺|機器視覺"
+  },
+  {
+    "name": "Generative AI",
+    "group": "機器學習",
+    "pattern": "GenAI|generative AI|生成式(?:人工智慧|AI)"
+  },
+  {
+    "name": "CUDA",
+    "group": "機器學習",
+    "pattern": "CUDA"
+  },
+  {
+    "name": "OpenAI",
+    "group": "機器學習",
+    "pattern": "OpenAI"
+  },
+  {
+    "name": "Transformers",
+    "group": "機器學習",
+    "pattern": "transformers?"
+  },
+  {
+    "name": "SageMaker",
+    "group": "機器學習",
+    "pattern": "SageMaker"
+  },
+  {
+    "name": "Hugging Face",
+    "group": "機器學習",
+    "pattern": "Hugging Face"
+  },
+  {
+    "name": "AWS",
+    "group": "雲端",
+    "pattern": "AWS|Amazon Web Services"
+  },
+  {
+    "name": "Azure",
+    "group": "雲端",
+    "pattern": "(?:Microsoft )?Azure"
+  },
+  {
+    "name": "GCP",
+    "group": "雲端",
+    "pattern": "GCP|Google Cloud(?: Platform)?"
+  },
+  {
+    "name": "OCI",
+    "group": "雲端",
+    "pattern": "OCI|Oracle Cloud(?: Infrastructure)?"
+  },
+  {
+    "name": "EC2",
+    "group": "雲端",
+    "pattern": "EC2"
+  },
+  {
+    "name": "S3",
+    "group": "雲端",
+    "pattern": "S3"
+  },
+  {
+    "name": "EKS",
+    "group": "雲端",
+    "pattern": "EKS"
+  },
+  {
+    "name": "GKE",
+    "group": "雲端",
+    "pattern": "GKE"
+  },
+  {
+    "name": "AKS",
+    "group": "雲端",
+    "pattern": "AKS"
+  },
+  {
+    "name": "AWS Lambda",
+    "group": "雲端",
+    "pattern": "AWS Lambda"
+  },
+  {
+    "name": "CloudFormation",
+    "group": "雲端",
+    "pattern": "CloudFormation"
+  },
+  {
+    "name": "VMware",
+    "group": "雲端",
+    "pattern": "VMware"
+  },
+  {
+    "name": "Hyper-V",
+    "group": "雲端",
+    "pattern": "Hyper-V"
+  },
+  {
+    "name": "Linux",
+    "group": "維運與網路",
+    "pattern": "Linux"
+  },
+  {
+    "name": "Windows Server",
+    "group": "維運與網路",
+    "pattern": "Windows Server"
+  },
+  {
+    "name": "Windows",
+    "group": "維運與網路",
+    "pattern": "Windows"
+  },
+  {
+    "name": "Unix",
+    "group": "維運與網路",
+    "pattern": "Unix"
+  },
+  {
+    "name": "Ubuntu",
+    "group": "維運與網路",
+    "pattern": "Ubuntu"
+  },
+  {
+    "name": "Docker",
+    "group": "維運與網路",
+    "pattern": "Docker"
+  },
+  {
+    "name": "Docker Compose",
+    "group": "維運與網路",
+    "pattern": "Docker Compose"
+  },
+  {
+    "name": "Kubernetes",
+    "group": "維運與網路",
+    "pattern": "Kubernetes|K8s"
+  },
+  {
+    "name": "Terraform",
+    "group": "維運與網路",
+    "pattern": "Terraform"
+  },
+  {
+    "name": "Ansible",
+    "group": "維運與網路",
+    "pattern": "Ansible"
+  },
+  {
+    "name": "Jenkins",
+    "group": "維運與網路",
+    "pattern": "Jenkins"
+  },
+  {
+    "name": "GitHub Actions",
+    "group": "維運與網路",
+    "pattern": "GitHub Actions"
+  },
+  {
+    "name": "GitLab",
+    "group": "維運與網路",
+    "pattern": "GitLab"
+  },
+  {
+    "name": "Git",
+    "group": "維運與網路",
+    "pattern": "Git"
+  },
+  {
+    "name": "Helm",
+    "group": "維運與網路",
+    "pattern": "Helm"
+  },
+  {
+    "name": "CI/CD",
+    "group": "維運與網路",
+    "pattern": "CI\\s*/\\s*CD|continuous integration and (?:continuous )?(?:delivery|deployment)"
+  },
+  {
+    "name": "DevOps",
+    "group": "維運與網路",
+    "pattern": "DevOps"
+  },
+  {
+    "name": "Prometheus",
+    "group": "維運與網路",
+    "pattern": "Prometheus"
+  },
+  {
+    "name": "Grafana",
+    "group": "維運與網路",
+    "pattern": "Grafana"
+  },
+  {
+    "name": "Datadog",
+    "group": "維運與網路",
+    "pattern": "Datadog"
+  },
+  {
+    "name": "OpenTelemetry",
+    "group": "維運與網路",
+    "pattern": "OpenTelemetry"
+  },
+  {
+    "name": "Elasticsearch",
+    "group": "維運與網路",
+    "pattern": "Elasticsearch"
+  },
+  {
+    "name": "Nginx",
+    "group": "維運與網路",
+    "pattern": "Nginx"
+  },
+  {
+    "name": "Cisco",
+    "group": "維運與網路",
+    "pattern": "Cisco"
+  },
+  {
+    "name": "TCP/IP",
+    "group": "維運與網路",
+    "pattern": "TCP/IP"
+  },
+  {
+    "name": "DNS",
+    "group": "維運與網路",
+    "pattern": "DNS"
+  },
+  {
+    "name": "VLAN",
+    "group": "維運與網路",
+    "pattern": "VLAN"
+  },
+  {
+    "name": "BGP",
+    "group": "維運與網路",
+    "pattern": "BGP"
+  },
+  {
+    "name": "OSPF",
+    "group": "維運與網路",
+    "pattern": "OSPF"
+  },
+  {
+    "name": "VPN",
+    "group": "維運與網路",
+    "pattern": "VPN"
+  },
+  {
+    "name": "Firewall",
+    "group": "維運與網路",
+    "pattern": "firewalls?|防火牆"
+  },
+  {
+    "name": "Active Directory",
+    "group": "維運與網路",
+    "pattern": "Active Directory|Azure AD"
+  },
+  {
+    "name": "Power Platform",
+    "group": "維運與網路",
+    "pattern": "Power Platform"
+  },
+  {
+    "name": "Microsoft 365",
+    "group": "維運與網路",
+    "pattern": "M365|Microsoft 365"
+  },
+  {
+    "name": "Okta",
+    "group": "維運與網路",
+    "pattern": "Okta"
+  },
+  {
+    "name": "Aruba",
+    "group": "維運與網路",
+    "pattern": "Aruba"
+  },
+  {
+    "name": "SRE",
+    "group": "維運與網路",
+    "pattern": "SRE"
+  },
+  {
+    "name": "IIS",
+    "group": "維運與網路",
+    "pattern": "IIS"
+  },
+  {
+    "name": "IaC",
+    "group": "維運與網路",
+    "pattern": "IaC|infrastructure as code"
+  },
+  {
+    "name": "React",
+    "group": "應用開發",
+    "pattern": "React(?:\\.js|JS)?"
+  },
+  {
+    "name": "Vue",
+    "group": "應用開發",
+    "pattern": "Vue(?:\\.js|JS)?"
+  },
+  {
+    "name": "Angular",
+    "group": "應用開發",
+    "pattern": "Angular"
+  },
+  {
+    "name": "Node.js",
+    "group": "應用開發",
+    "pattern": "Node\\.?js"
+  },
+  {
+    "name": "Next.js",
+    "group": "應用開發",
+    "pattern": "Next\\.?js"
+  },
+  {
+    "name": "HTML",
+    "group": "應用開發",
+    "pattern": "HTML5?"
+  },
+  {
+    "name": "CSS",
+    "group": "應用開發",
+    "pattern": "CSS3?"
+  },
+  {
+    "name": "Sass",
+    "group": "應用開發",
+    "pattern": "Sass"
+  },
+  {
+    "name": "Tailwind CSS",
+    "group": "應用開發",
+    "pattern": "Tailwind(?: CSS)?"
+  },
+  {
+    "name": "jQuery",
+    "group": "應用開發",
+    "pattern": "jQuery"
+  },
+  {
+    "name": "Spring Boot",
+    "group": "應用開發",
+    "pattern": "Spring Boot"
+  },
+  {
+    "name": "Django",
+    "group": "應用開發",
+    "pattern": "Django"
+  },
+  {
+    "name": "Flask",
+    "group": "應用開發",
+    "pattern": "Flask"
+  },
+  {
+    "name": "FastAPI",
+    "group": "應用開發",
+    "pattern": "FastAPI"
+  },
+  {
+    "name": ".NET",
+    "group": "應用開發",
+    "pattern": "\\.NET(?: Core| Framework)?"
+  },
+  {
+    "name": "ASP.NET",
+    "group": "應用開發",
+    "pattern": "ASP\\.NET"
+  },
+  {
+    "name": "REST API",
+    "group": "應用開發",
+    "pattern": "REST(?:ful)?(?: APIs?)?"
+  },
+  {
+    "name": "GraphQL",
+    "group": "應用開發",
+    "pattern": "GraphQL"
+  },
+  {
+    "name": "gRPC",
+    "group": "應用開發",
+    "pattern": "gRPC"
+  },
+  {
+    "name": "Microservices",
+    "group": "應用開發",
+    "pattern": "micro\\s?services?|微服務"
+  },
+  {
+    "name": "WebSocket",
+    "group": "應用開發",
+    "pattern": "WebSocket"
+  },
+  {
+    "name": "Figma",
+    "group": "應用開發",
+    "pattern": "Figma"
+  },
+  {
+    "name": "SAP",
+    "group": "應用開發",
+    "pattern": "SAP"
+  },
+  {
+    "name": "API",
+    "group": "應用開發",
+    "pattern": "APIs?"
+  },
+  {
+    "name": "OAuth",
+    "group": "應用開發",
+    "pattern": "OAuth"
+  },
+  {
+    "name": "JSON",
+    "group": "應用開發",
+    "pattern": "JSON"
+  },
+  {
+    "name": "Selenium",
+    "group": "測試",
+    "pattern": "Selenium"
+  },
+  {
+    "name": "JUnit",
+    "group": "測試",
+    "pattern": "JUnit"
+  },
+  {
+    "name": "Pytest",
+    "group": "測試",
+    "pattern": "Pytest"
+  },
+  {
+    "name": "Cypress",
+    "group": "測試",
+    "pattern": "Cypress"
+  },
+  {
+    "name": "Playwright",
+    "group": "測試",
+    "pattern": "Playwright"
+  },
+  {
+    "name": "Postman",
+    "group": "測試",
+    "pattern": "Postman"
+  },
+  {
+    "name": "JMeter",
+    "group": "測試",
+    "pattern": "JMeter"
+  },
+  {
+    "name": "Jira",
+    "group": "測試",
+    "pattern": "Jira"
+  },
+  {
+    "name": "TestRail",
+    "group": "測試",
+    "pattern": "TestRail"
+  },
+  {
+    "name": "Unit Testing",
+    "group": "測試",
+    "pattern": "unit tests?|unit testing|單元測試"
+  },
+  {
+    "name": "Test Automation",
+    "group": "測試",
+    "pattern": "test automation|automated testing|自動化測試|測試自動化"
+  },
+  {
+    "name": "Excel",
+    "group": "商業分析",
+    "pattern": "Excel"
+  },
+  {
+    "name": "Tableau",
+    "group": "商業分析",
+    "pattern": "Tableau"
+  },
+  {
+    "name": "Power BI",
+    "group": "商業分析",
+    "pattern": "Power\\s?BI"
+  },
+  {
+    "name": "Looker",
+    "group": "商業分析",
+    "pattern": "Looker"
+  },
+  {
+    "name": "Qlik",
+    "group": "商業分析",
+    "pattern": "Qlik"
+  },
+  {
+    "name": "GA4",
+    "group": "商業分析",
+    "pattern": "GA4|Google Analytics 4"
+  },
+  {
+    "name": "A/B Testing",
+    "group": "商業分析",
+    "pattern": "A/B tests?|A/B testing"
+  },
+  {
+    "name": "SPSS",
+    "group": "商業分析",
+    "pattern": "SPSS"
+  },
+  {
+    "name": "SAS",
+    "group": "商業分析",
+    "pattern": "SAS"
+  },
+  {
+    "name": "統計分析",
+    "group": "商業分析",
+    "pattern": "統計分析|statistical analysis"
+  },
+  {
+    "name": "PowerPoint",
+    "group": "商業分析",
+    "pattern": "PowerPoint"
+  }
+]

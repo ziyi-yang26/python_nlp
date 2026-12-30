@@ -1,0 +1,37 @@
+{
+  "versions": {
+    "conservative": {
+      "sentences": 674,
+      "tasks": 1181,
+      "requests": 454,
+      "parts": [
+        227,
+        227
+      ]
+    },
+    "balanced": {
+      "sentences": 674,
+      "tasks": 1181,
+      "requests": 351,
+      "parts": [
+        176,
+        175
+      ]
+    },
+    "aggressive": {
+      "sentences": 674,
+      "tasks": 1181,
+      "requests": 271,
+      "parts": [
+        136,
+        135
+      ]
+    }
+  },
+  "unique_jobs": 100,
+  "input_hashes": true,
+  "all_routes_covered": true,
+  "cache_and_shards_verified": true,
+  "excel_checked": true,
+  "model_invocations": 0
+}

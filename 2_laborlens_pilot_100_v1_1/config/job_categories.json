@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "name": "Data Analyst",
+    "pattern": "資料分析師|數據分析師|data analyst"
+  },
+  {
+    "id": 2,
+    "name": "Data Engineer",
+    "pattern": "資料工程師|數據工程師|data engineer(?!ing)"
+  },
+  {
+    "id": 3,
+    "name": "Data Scientist",
+    "pattern": "資料科學家|數據科學家|data scientist"
+  },
+  {
+    "id": 4,
+    "name": "Machine Learning Engineer",
+    "pattern": "機器學習工程師|深度學習工程師|machine learning engineer|ML engineer"
+  },
+  {
+    "id": 5,
+    "name": "AI Engineer",
+    "pattern": "AI應用工程師|AI工程師|AI 應用工程師|AI Engineer|生成式AI工程師"
+  },
+  {
+    "id": 6,
+    "name": "Backend Engineer",
+    "pattern": "後端工程師|後端開發工程師|back[ -]?end (?:software )?engineer"
+  },
+  {
+    "id": 7,
+    "name": "Frontend Engineer",
+    "pattern": "前端工程師|前端開發工程師|front[ -]?end (?:software )?engineer"
+  },
+  {
+    "id": 8,
+    "name": "Full-Stack Engineer",
+    "pattern": "全端工程師|全端開發工程師|full[ -]?stack (?:software )?engineer"
+  },
+  {
+    "id": 9,
+    "name": "DevOps Engineer",
+    "pattern": "DevOps[ ]?(?:工程師|engineer)"
+  },
+  {
+    "id": 10,
+    "name": "Cloud Engineer",
+    "pattern": "雲端工程師|雲端架構工程師|Cloud (?:infrastructure )?engineer"
+  },
+  {
+    "id": 11,
+    "name": "Database Administrator",
+    "pattern": "資料庫管理師|資料庫管理工程師|Database Administrator|\\bDBA\\b"
+  },
+  {
+    "id": 12,
+    "name": "Systems Engineer",
+    "pattern": "系統維運工程師|系統管理工程師|IT Systems? Engineer|Windows Systems? Engineer|Linux Systems? Engineer"
+  },
+  {
+    "id": 13,
+    "name": "Quality Assurance Engineer",
+    "pattern": "軟體測試工程師|軟體品保工程師|\\bQA (?:Automation )?Engineer|Software Quality Assurance Engineer"
+  },
+  {
+    "id": 14,
+    "name": "Network Engineer",
+    "pattern": "網路工程師|網路管理工程師|Network Engineer"
+  },
+  {
+    "id": 15,
+    "name": "Site Reliability Engineer",
+    "pattern": "Site Reliability Engineer|\\bSRE\\b|網站可靠性工程師"
+  },
+  {
+    "id": 16,
+    "name": "Non-IT Related",
+    "pattern": "行政助理|業務助理|\\bAccountant\\b|Registered Nurse|Restaurant Manager"
+  },
+  {
+    "id": 17,
+    "name": "Other IT-Related",
+    "pattern": "資安工程師|iOS工程師|Android工程師|Android Developer|iOS Developer|Cybersecurity Engineer"
+  }
+]

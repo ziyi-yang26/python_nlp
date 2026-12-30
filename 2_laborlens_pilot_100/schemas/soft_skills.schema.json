@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "sentence_id": {
+      "title": "Sentence Id",
+      "type": "integer"
+    },
+    "section_id": {
+      "title": "Section Id",
+      "type": "integer"
+    },
+    "section": {
+      "title": "Section",
+      "type": "string"
+    },
+    "evidence": {
+      "title": "Evidence",
+      "type": "string"
+    },
+    "evidence_start": {
+      "title": "Evidence Start",
+      "type": "integer"
+    },
+    "evidence_end": {
+      "title": "Evidence End",
+      "type": "integer"
+    },
+    "soft_skill_id": {
+      "maximum": 13,
+      "minimum": 1,
+      "title": "Soft Skill Id",
+      "type": "integer"
+    },
+    "soft_skill": {
+      "title": "Soft Skill",
+      "type": "string"
+    },
+    "evidence_type": {
+      "enum": [
+        "IMPLICIT",
+        "EXPLICIT"
+      ],
+      "title": "Evidence Type",
+      "type": "string"
+    }
+  },
+  "required": [
+    "sentence_id",
+    "section_id",
+    "section",
+    "evidence",
+    "evidence_start",
+    "evidence_end",
+    "soft_skill_id",
+    "soft_skill",
+    "evidence_type"
+  ],
+  "title": "Soft",
+  "type": "object"
+}

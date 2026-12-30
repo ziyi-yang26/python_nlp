@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "category_id": {
+      "maximum": 17,
+      "minimum": 1,
+      "title": "Category Id",
+      "type": "integer"
+    },
+    "category_name": {
+      "title": "Category Name",
+      "type": "string"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "method": {
+      "const": "AI_SILVER",
+      "title": "Method",
+      "type": "string"
+    },
+    "seniority": {
+      "title": "Seniority",
+      "type": "string"
+    }
+  },
+  "required": [
+    "category_id",
+    "category_name",
+    "reason",
+    "method",
+    "seniority"
+  ],
+  "title": "Classification",
+  "type": "object"
+}

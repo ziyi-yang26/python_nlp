@@ -1,0 +1,680 @@
+{
+  "conservative": {
+    "name": "conservative",
+    "threshold": 20,
+    "sentence_paths": {
+      "LLM_REQUIRED": 454,
+      "RULE_DIRECT": 217,
+      "HUMAN_REVIEW": 3
+    },
+    "skill_paths": {
+      "LLM_REQUIRED": 868,
+      "RULE_DIRECT": 310,
+      "HUMAN_REVIEW": 3
+    },
+    "cpu_labels": {
+      "REQUIRED": 123,
+      "PREFERRED": 30,
+      "MENTIONED": 156,
+      "EXCLUDED": 1
+    },
+    "cpu_audit": 22,
+    "mixed": 19,
+    "gpu_jobs": 89,
+    "requests": 454,
+    "parts": [
+      227,
+      227
+    ],
+    "cache_duplicates": 0,
+    "chars": 453371,
+    "baseline_chars": 669733,
+    "target_chars": 39921,
+    "reasons": {
+      "AMBIGUOUS": 210,
+      "UNKNOWN_SECTION": 151,
+      "IMPLICIT": 135,
+      "EXAMPLE": 131,
+      "SHARED_VERB": 122,
+      "ALTERNATIVE": 86,
+      "CONFLICT": 66,
+      "MIXED": 14,
+      "CROSS_SENTENCE": 13,
+      "NEGATION": 4
+    },
+    "groups": [
+      {
+        "dimension": "platform",
+        "group": "104",
+        "n": 244,
+        "jobs": 44,
+        "paths": {
+          "LLM_REQUIRED": 183,
+          "RULE_DIRECT": 58,
+          "HUMAN_REVIEW": 3
+        }
+      },
+      {
+        "dimension": "platform",
+        "group": "HF",
+        "n": 430,
+        "jobs": 45,
+        "paths": {
+          "LLM_REQUIRED": 271,
+          "RULE_DIRECT": 159
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "AI Engineer",
+        "n": 14,
+        "jobs": 4,
+        "paths": {
+          "LLM_REQUIRED": 6,
+          "RULE_DIRECT": 8
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Backend Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "LLM_REQUIRED": 45,
+          "RULE_DIRECT": 14,
+          "HUMAN_REVIEW": 1
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Cloud Engineer",
+        "n": 55,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 35,
+          "RULE_DIRECT": 20
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Analyst",
+        "n": 16,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 13,
+          "RULE_DIRECT": 3
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Engineer",
+        "n": 39,
+        "jobs": 4,
+        "paths": {
+          "LLM_REQUIRED": 27,
+          "RULE_DIRECT": 12
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Scientist",
+        "n": 29,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 22,
+          "RULE_DIRECT": 7
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Database Administrator",
+        "n": 35,
+        "jobs": 6,
+        "paths": {
+          "HUMAN_REVIEW": 1,
+          "LLM_REQUIRED": 19,
+          "RULE_DIRECT": 15
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "DevOps Engineer",
+        "n": 111,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 66,
+          "HUMAN_REVIEW": 1,
+          "RULE_DIRECT": 44
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Frontend Engineer",
+        "n": 30,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 24,
+          "RULE_DIRECT": 6
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Full-Stack Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "LLM_REQUIRED": 38,
+          "RULE_DIRECT": 22
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Machine Learning Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 28,
+          "RULE_DIRECT": 19
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Network Engineer",
+        "n": 36,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 32,
+          "RULE_DIRECT": 4
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Quality Assurance Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 33,
+          "RULE_DIRECT": 14
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Site Reliability Engineer",
+        "n": 50,
+        "jobs": 5,
+        "paths": {
+          "RULE_DIRECT": 22,
+          "LLM_REQUIRED": 28
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Systems Engineer",
+        "n": 45,
+        "jobs": 8,
+        "paths": {
+          "LLM_REQUIRED": 38,
+          "RULE_DIRECT": 7
+        }
+      }
+    ],
+    "ai_check": {
+      "matched": 149,
+      "direct": 40,
+      "agreed": 40,
+      "differences": []
+    }
+  },
+  "balanced": {
+    "name": "balanced",
+    "threshold": 40,
+    "sentence_paths": {
+      "LLM_REQUIRED": 351,
+      "RULE_DIRECT": 320,
+      "HUMAN_REVIEW": 3
+    },
+    "skill_paths": {
+      "LLM_REQUIRED": 665,
+      "RULE_DIRECT": 513,
+      "HUMAN_REVIEW": 3
+    },
+    "cpu_labels": {
+      "REQUIRED": 212,
+      "PREFERRED": 41,
+      "MENTIONED": 259,
+      "EXCLUDED": 1
+    },
+    "cpu_audit": 33,
+    "mixed": 18,
+    "gpu_jobs": 86,
+    "requests": 351,
+    "parts": [
+      176,
+      175
+    ],
+    "cache_duplicates": 0,
+    "chars": 350979,
+    "baseline_chars": 669733,
+    "target_chars": 30280,
+    "reasons": {
+      "AMBIGUOUS": 149,
+      "UNKNOWN_SECTION": 144,
+      "IMPLICIT": 135,
+      "EXAMPLE": 113,
+      "SHARED_VERB": 98,
+      "ALTERNATIVE": 86,
+      "CONFLICT": 66,
+      "MIXED": 14,
+      "CROSS_SENTENCE": 13,
+      "NEGATION": 4
+    },
+    "groups": [
+      {
+        "dimension": "platform",
+        "group": "104",
+        "n": 244,
+        "jobs": 44,
+        "paths": {
+          "LLM_REQUIRED": 158,
+          "RULE_DIRECT": 83,
+          "HUMAN_REVIEW": 3
+        }
+      },
+      {
+        "dimension": "platform",
+        "group": "HF",
+        "n": 430,
+        "jobs": 45,
+        "paths": {
+          "LLM_REQUIRED": 193,
+          "RULE_DIRECT": 237
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "AI Engineer",
+        "n": 14,
+        "jobs": 4,
+        "paths": {
+          "LLM_REQUIRED": 4,
+          "RULE_DIRECT": 10
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Backend Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "LLM_REQUIRED": 37,
+          "RULE_DIRECT": 22,
+          "HUMAN_REVIEW": 1
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Cloud Engineer",
+        "n": 55,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 30,
+          "RULE_DIRECT": 25
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Analyst",
+        "n": 16,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 12,
+          "RULE_DIRECT": 4
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Engineer",
+        "n": 39,
+        "jobs": 4,
+        "paths": {
+          "LLM_REQUIRED": 22,
+          "RULE_DIRECT": 17
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Scientist",
+        "n": 29,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 20,
+          "RULE_DIRECT": 9
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Database Administrator",
+        "n": 35,
+        "jobs": 6,
+        "paths": {
+          "HUMAN_REVIEW": 1,
+          "LLM_REQUIRED": 9,
+          "RULE_DIRECT": 25
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "DevOps Engineer",
+        "n": 111,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 43,
+          "HUMAN_REVIEW": 1,
+          "RULE_DIRECT": 67
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Frontend Engineer",
+        "n": 30,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 19,
+          "RULE_DIRECT": 11
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Full-Stack Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "LLM_REQUIRED": 29,
+          "RULE_DIRECT": 31
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Machine Learning Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 27,
+          "RULE_DIRECT": 20
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Network Engineer",
+        "n": 36,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 27,
+          "RULE_DIRECT": 9
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Quality Assurance Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 24,
+          "RULE_DIRECT": 23
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Site Reliability Engineer",
+        "n": 50,
+        "jobs": 5,
+        "paths": {
+          "RULE_DIRECT": 30,
+          "LLM_REQUIRED": 20
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Systems Engineer",
+        "n": 45,
+        "jobs": 8,
+        "paths": {
+          "LLM_REQUIRED": 28,
+          "RULE_DIRECT": 17
+        }
+      }
+    ],
+    "ai_check": {
+      "matched": 149,
+      "direct": 58,
+      "agreed": 58,
+      "differences": []
+    }
+  },
+  "aggressive": {
+    "name": "aggressive",
+    "threshold": 60,
+    "sentence_paths": {
+      "LLM_REQUIRED": 271,
+      "RULE_DIRECT": 400,
+      "HUMAN_REVIEW": 3
+    },
+    "skill_paths": {
+      "LLM_REQUIRED": 537,
+      "RULE_DIRECT": 641,
+      "HUMAN_REVIEW": 3
+    },
+    "cpu_labels": {
+      "MENTIONED": 375,
+      "REQUIRED": 224,
+      "PREFERRED": 41,
+      "EXCLUDED": 1
+    },
+    "cpu_audit": 41,
+    "mixed": 20,
+    "gpu_jobs": 76,
+    "requests": 271,
+    "parts": [
+      136,
+      135
+    ],
+    "cache_duplicates": 0,
+    "chars": 276182,
+    "baseline_chars": 669733,
+    "target_chars": 24304,
+    "reasons": {
+      "AMBIGUOUS": 124,
+      "EXAMPLE": 107,
+      "UNKNOWN_SECTION": 92,
+      "ALTERNATIVE": 86,
+      "SHARED_VERB": 82,
+      "IMPLICIT": 72,
+      "CONFLICT": 66,
+      "MIXED": 14,
+      "CROSS_SENTENCE": 13,
+      "NEGATION": 4
+    },
+    "groups": [
+      {
+        "dimension": "platform",
+        "group": "104",
+        "n": 244,
+        "jobs": 44,
+        "paths": {
+          "LLM_REQUIRED": 107,
+          "RULE_DIRECT": 134,
+          "HUMAN_REVIEW": 3
+        }
+      },
+      {
+        "dimension": "platform",
+        "group": "HF",
+        "n": 430,
+        "jobs": 45,
+        "paths": {
+          "LLM_REQUIRED": 164,
+          "RULE_DIRECT": 266
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "AI Engineer",
+        "n": 14,
+        "jobs": 4,
+        "paths": {
+          "LLM_REQUIRED": 4,
+          "RULE_DIRECT": 10
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Backend Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "RULE_DIRECT": 32,
+          "LLM_REQUIRED": 27,
+          "HUMAN_REVIEW": 1
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Cloud Engineer",
+        "n": 55,
+        "jobs": 6,
+        "paths": {
+          "RULE_DIRECT": 30,
+          "LLM_REQUIRED": 25
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Analyst",
+        "n": 16,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 11,
+          "RULE_DIRECT": 5
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Engineer",
+        "n": 39,
+        "jobs": 4,
+        "paths": {
+          "RULE_DIRECT": 21,
+          "LLM_REQUIRED": 18
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Data Scientist",
+        "n": 29,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 14,
+          "RULE_DIRECT": 15
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Database Administrator",
+        "n": 35,
+        "jobs": 6,
+        "paths": {
+          "HUMAN_REVIEW": 1,
+          "RULE_DIRECT": 28,
+          "LLM_REQUIRED": 6
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "DevOps Engineer",
+        "n": 111,
+        "jobs": 6,
+        "paths": {
+          "RULE_DIRECT": 72,
+          "HUMAN_REVIEW": 1,
+          "LLM_REQUIRED": 38
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Frontend Engineer",
+        "n": 30,
+        "jobs": 6,
+        "paths": {
+          "RULE_DIRECT": 16,
+          "LLM_REQUIRED": 14
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Full-Stack Engineer",
+        "n": 60,
+        "jobs": 7,
+        "paths": {
+          "LLM_REQUIRED": 21,
+          "RULE_DIRECT": 39
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Machine Learning Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "RULE_DIRECT": 31,
+          "LLM_REQUIRED": 16
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Network Engineer",
+        "n": 36,
+        "jobs": 6,
+        "paths": {
+          "RULE_DIRECT": 17,
+          "LLM_REQUIRED": 19
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Quality Assurance Engineer",
+        "n": 47,
+        "jobs": 6,
+        "paths": {
+          "LLM_REQUIRED": 17,
+          "RULE_DIRECT": 30
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Site Reliability Engineer",
+        "n": 50,
+        "jobs": 5,
+        "paths": {
+          "RULE_DIRECT": 34,
+          "LLM_REQUIRED": 16
+        }
+      },
+      {
+        "dimension": "category",
+        "group": "Systems Engineer",
+        "n": 45,
+        "jobs": 8,
+        "paths": {
+          "LLM_REQUIRED": 25,
+          "RULE_DIRECT": 20
+        }
+      }
+    ],
+    "ai_check": {
+      "matched": 149,
+      "direct": 81,
+      "agreed": 81,
+      "differences": []
+    }
+  }
+}
